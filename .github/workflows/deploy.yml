@@ -17,6 +17,9 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ./misty-valley
     steps:
       - name: Checkout code
         uses: actions/checkout@v4
@@ -35,7 +38,7 @@ jobs:
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
-          path: ./dist
+          path: ./misty-valley/dist
 
   deploy:
     environment:
