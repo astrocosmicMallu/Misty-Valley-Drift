@@ -35,6 +35,10 @@ jobs:
       - name: Build production site
         run: npx vite build --base=/${{ github.event.repository.name }}/
 
+      - name: Fix asset base paths for GitHub Pages
+        run: |
+          find dist -type f \( -name "*.js" -o -name "*.html" -o -name "*.css" -o -name "*.json" \) -exec sed -i "s|\"/assets/|\"/${{ github.event.repository.name }}/assets/|g; s|'/assets/|'/${{ github.event.repository.name }}/assets/|g; s|\`/assets/|\`/${{ github.event.repository.name }}/assets/|g" {} +
+
       - name: Upload Pages artifact
         uses: actions/upload-pages-artifact@v3
         with:
