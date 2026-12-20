@@ -1,0 +1,20 @@
+# Archive mountain texture and rendering pass
+
+## Texture
+
+- Added a 1024×1024 WebP diffuse texture derived from **Gray Rocks** by Dimitrios Savva, obtained from the Cell_Mode archive collection at `https://archive.org/download/Nature_assets_textures/gray_rocks_1k.gltf.zip`. Poly Haven identifies the source as CC0: `https://polyhaven.com/a/gray_rocks` and `https://polyhaven.com/license`. Details, archive MD5, source and output SHA-256 hashes are recorded in `public/assets/CREDITS.md`.
+- The local file is 419,568 bytes. The mountain uses its red-channel rock variation on the nearest massif, blending it into existing procedural geology. The image is a photographed rocky ground surface adapted to the mountain, not a measured/photographed mountain or a height map. The same three world-aligned texture samples were already used for the old rock detail; the other two ranges retain their procedural surface and all existing snow, forest, lighting, mist and sky behavior.
+- It is an additional 1K color texture, approximately 5.33 MiB of GPU storage if expanded to RGBA8 with a full mip chain, implementation dependent, plus decoded CPU-side memory. The file is counted by the existing LoadingManager. If it fails to load, the game falls back to the existing rock texture instead of failing startup; the fallback is reported to the console.
+
+## CPU and GPU work
+
+- For the entire mountain scene the solar/lunar direction and eight directional-horizon weights do not vary per pixel. These are now computed on the CPU only when light values change and passed as uniforms, instead of calculating eight powers per fragment. The same horizon blend, dynamic day/night lighting and texture sample count are retained.
+- During one-time massif construction, the fixed eight ray directions and neighboring grid distances are calculated once per range instead of recomputing trigonometry and hypot functions per vertex/neighbor. Terrain/grass counts, resolution, shading options and explicit graphics choices are unchanged.
+- `tests/mountain-refresh/lighting.mjs` compared 10,000 directions to the previous equation; maximum numerical difference was approximately 2.4e-11. `compare.mjs` compares geometry attribute SHA-256, draw count and pixel readbacks against the pre-optimization formula with the same new rock texture. The tested desktop/mobile software WebGL2 and mobile software WebGPU paths matched geometry exactly; rendered day/night comparisons differed by at most 1 channel value (0–255).
+- Isolated 400×256 software-renderer timings fluctuated considerably (examples: mobile WebGL2 before/after 166.7/166.7 ms; desktop WebGL2 300.0/308.6 ms; mobile WebGPU 166.3/171.4 ms on sequential runs). Contended runs varied much more. These do **not** establish an end-to-end FPS gain, nor a physical-device regression or improvement; the change removes repeated shader work structurally but actual GPU performance requires profiling. The added texture also has a real memory cost.
+
+## Verification and caveats
+
+- `npm run build` passed with pre-existing Vite chunk/namespace/dynamic-import warnings. Production `tests/low-end/production-quality.mjs` loaded the new mountain texture and verified Very Low, Low, Medium and Auto selection/persistence.
+- `tests/mountain-refresh/fallback-production.mjs` intentionally returned HTTP 404 for the mountain texture; the production game loaded three mountain ranges using the existing rock texture and produced no uncaught page errors. This is a controlled failure case, not proof against all failures.
+- Desktop/mobile mountain geometry, an actual-render texture comparison, dynamic sun/moon math, boot/error recovery, measured loading animation, intro scheduling, automatic-quality logic, terrain equivalence and settings tests passed. Isolated mountain scenes were rendered with Chromium software WebGL2 and WebGPU (not full-game WebGPU). Browser/driver/device loss, physical low-end FPS, battery, Safari/Firefox, all interactions and every possible failure cannot be exhaustively tested or guaranteed crash-free in this environment.

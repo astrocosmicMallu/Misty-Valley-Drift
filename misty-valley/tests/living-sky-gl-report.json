@@ -1,0 +1,194 @@
+{
+  "gpu": false,
+  "errors": [],
+  "frames": [
+    {
+      "name": "day-0",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 12,
+      "t": 10,
+      "coverage": 0.45,
+      "offset": [
+        79.73200224051718,
+        25.357974007919175
+      ],
+      "renderMs": 363.70000000018626
+    },
+    {
+      "name": "day-12",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 12,
+      "t": 22,
+      "coverage": 0.45,
+      "offset": [
+        172.21932849982153,
+        56.550188493895995
+      ],
+      "renderMs": 0.7999999998137355
+    },
+    {
+      "name": "day-evolved",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 12,
+      "t": 95,
+      "coverage": 0.45,
+      "offset": [
+        172.21932849982153,
+        56.550188493895995
+      ],
+      "renderMs": 1.900000000372529
+    },
+    {
+      "name": "day-evolved-2",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 12,
+      "t": 125,
+      "coverage": 0.45,
+      "offset": [
+        172.21932849982153,
+        56.550188493895995
+      ],
+      "renderMs": 1
+    },
+    {
+      "name": "clear",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 12,
+      "t": 130,
+      "coverage": 0.045,
+      "offset": [
+        214.19031893363336,
+        78.86186671738254
+      ],
+      "renderMs": 1.099999999627471
+    },
+    {
+      "name": "overcast",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 12,
+      "t": 135,
+      "coverage": 0.94,
+      "offset": [
+        251.8849028948768,
+        99.20856529876147
+      ],
+      "renderMs": 1.599999999627471
+    },
+    {
+      "name": "sunset",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 19.1,
+      "t": 140,
+      "coverage": 0.45,
+      "offset": [
+        298.9990960309326,
+        125.02069278212035
+      ],
+      "renderMs": 1.2000000001862645
+    },
+    {
+      "name": "aurora-0",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 0,
+      "t": 150,
+      "coverage": 0.045,
+      "offset": [
+        382.8156188931763,
+        171.9398405593975
+      ],
+      "renderMs": 0.8000000007450581
+    },
+    {
+      "name": "aurora-6",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 0,
+      "t": 156,
+      "coverage": 0.045,
+      "offset": [
+        427.9432380872699,
+        197.76425176748435
+      ],
+      "renderMs": 1.400000000372529
+    },
+    {
+      "name": "aurora-18",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 0,
+      "t": 168,
+      "coverage": 0.045,
+      "offset": [
+        517.9219385247198,
+        250.4793397664711
+      ],
+      "renderMs": 0.900000000372529
+    },
+    {
+      "name": "aurora-off",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 0,
+      "t": 168,
+      "coverage": 0.045,
+      "offset": [
+        517.9219385247198,
+        250.4793397664711
+      ],
+      "renderMs": 0.7000000001862645
+    },
+    {
+      "name": "aurora-overcast",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 0,
+      "t": 168,
+      "coverage": 0.94,
+      "offset": [
+        517.9219385247198,
+        250.4793397664711
+      ],
+      "renderMs": 0.900000000372529
+    },
+    {
+      "name": "moon",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 21,
+      "t": 180,
+      "coverage": 0.045,
+      "offset": [
+        629.4465694431076,
+        317.7683103869455
+      ],
+      "renderMs": 0.7000000001862645
+    },
+    {
+      "name": "river-day",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 12,
+      "t": 185,
+      "coverage": 0.45,
+      "offset": [
+        666.5219061252391,
+        340.5795247053657
+      ],
+      "renderMs": 103.20000000018626
+    },
+    {
+      "name": "river-night",
+      "backend": "WEBGL2 FALLBACK",
+      "hour": 0,
+      "t": 190,
+      "coverage": 0.045,
+      "offset": [
+        707.5894996760998,
+        366.1249496487972
+      ],
+      "renderMs": 54
+    }
+  ],
+  "retiredRequests": [],
+  "continuity": {
+    "maxCoverageStep": 0.0021336550343965532,
+    "min": 0.26562171469084905,
+    "max": 0.7040062734145381,
+    "maxColorStep": 0.010406839235521992,
+    "maxSunStep": 0.006157234454820558
+  }
+}

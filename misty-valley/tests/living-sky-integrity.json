@@ -1,0 +1,21 @@
+{
+  "changedRuntimeFiles": [
+    "src/engine/journeyLighting.ts",
+    "src/world/atmosphere.ts",
+    "src/world/water.ts",
+    "src/world/mountains.ts"
+  ],
+  "newRuntimeFiles": [
+    "src/world/skyWeather.ts"
+  ],
+  "unchangedRuntimeFiles": 117,
+  "allExistingRuntimeAssetsByteIdentical": true,
+  "geometryForestGameplaySourcesUnchanged": true,
+  "build": "PASS",
+  "webgl": "PASS",
+  "nativeWebGPU": "PASS",
+  "imageMotionAndOcclusion": "PASS",
+  "mouseTouchTimeControls": "PASS",
+  "kayakPhysics": "PASS",
+  "limitations": "Bounded 2.5D cloud approximation, analytic scattering-inspired sky; retained forest HDR IBL is dynamically tinted/dimmed, water uses actual scene reflection. No hardware FPS claim."
+}

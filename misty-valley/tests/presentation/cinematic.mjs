@@ -1,0 +1,14 @@
+import {chromium} from '@playwright/test';import assert from 'node:assert/strict';
+const browser=await chromium.launch({headless:true,args:['--no-sandbox']});
+try{
+ for(const [width,height] of [[320,480],[360,740],[1280,720],[568,320],[360,240]]){
+  const p=await browser.newPage({viewport:{width,height},reducedMotion:'no-preference'});
+  await p.goto('http://localhost:5173/tests/opening/fixture.html');
+  await p.evaluate(async()=>{sessionStorage.clear();const {showCinematicIntro}=await import('/src/ui/cinematicIntro.ts');showCinematicIntro({muted:false,unlock:async()=>{window.audioUnlocked=true}})});
+  assert.equal(await p.locator('.cinematic-intro[open]').count(),1);
+  for(const selector of ['.cinematic-sound','.cinematic-skip']){const box=await p.locator(selector).boundingBox();assert.ok(box.x>=0&&box.y>=0&&box.x+box.width<=width+1&&box.y+box.height<=height+1,`${width}x${height}: ${selector}`)}
+  const boxes=await Promise.all(['.cinematic-sound','.cinematic-skip'].map(s=>p.locator(s).boundingBox()));assert.ok(boxes[0].x+boxes[0].width<=boxes[1].x||boxes[1].x+boxes[1].width<=boxes[0].x||boxes[0].y+boxes[0].height<=boxes[1].y||boxes[1].y+boxes[1].height<=boxes[0].y,`${width}x${height} overlapping intro buttons`);assert.equal(await p.evaluate(()=>!!window.audioUnlocked),false);await p.locator('.cinematic-skip').click();await p.locator('.cinematic-intro').waitFor({state:'detached'});assert.equal(await p.evaluate(()=>!!window.audioUnlocked),false);await p.close();console.log('PASS intro skip and layout',width,height);
+ }
+ const p=await browser.newPage({reducedMotion:'no-preference'});await p.goto('http://localhost:5173/tests/opening/fixture.html');await p.evaluate(async()=>{sessionStorage.clear();const {showCinematicIntro}=await import('/src/ui/cinematicIntro.ts');showCinematicIntro({muted:false,unlock:async()=>{window.audioUnlocked=true}})});await p.locator('.cinematic-sound').click();assert.equal(await p.evaluate(()=>window.audioUnlocked),true);assert.equal(await p.locator('.cinematic-intro[open]').count(),1);await p.locator('.cinematic-skip').click();await p.locator('.cinematic-intro').waitFor({state:'detached'});await p.evaluate(async()=>{const {showCinematicIntro}=await import('/src/ui/cinematicIntro.ts');showCinematicIntro({})});assert.equal(await p.locator('.cinematic-intro').count(),0);await p.close();
+ const q=await browser.newPage({reducedMotion:'reduce'});await q.goto('http://localhost:5173/tests/opening/fixture.html');await q.evaluate(async()=>{sessionStorage.clear();const {showCinematicIntro}=await import('/src/ui/cinematicIntro.ts');showCinematicIntro({})});assert.equal(await q.locator('.cinematic-intro').count(),0);await q.close();console.log('PASS explicit audio, session replay prevention and reduced motion');
+}finally{await browser.close()}

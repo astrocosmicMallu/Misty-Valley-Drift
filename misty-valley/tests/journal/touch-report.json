@@ -1,0 +1,29 @@
+{
+  "forward": {
+    "input": true,
+    "distance": 0.7633832565003189,
+    "side": -1,
+    "contacts": 4,
+    "speed": 0.750659435525445,
+    "grips": {
+      "maxReachRatio": 0.9885665212344112,
+      "gripError": 0
+    },
+    "journalStrokes": 2,
+    "journalPaddle": 0
+  },
+  "reverse": {
+    "input": true,
+    "direction": -1,
+    "speed": 1.1971057296105116
+  },
+  "single": {
+    "left": true,
+    "right": false,
+    "side": 1,
+    "direction": 1,
+    "heading": 0.4981444278036464
+  },
+  "look": 0.15,
+  "errors": []
+}

@@ -1,0 +1,19 @@
+# River ambience refinement
+
+## Added and extended
+- **AgX tone mapping** replaces ACES for realtime rendering. Path Studio display follows the renderer's selected tone mapping. Existing subtle bloom remains on the High graphics path; lower presets still bypass it to save GPU work.
+- **Dawn water mist** reuses the existing 24-instance mist system. Morning solar direction/elevation and humidity spread it farther across the river, lower and thinner, with gentle drift. This is soft billboard mist, not ray-marched volumetric fog or a thermodynamic condensation simulation.
+- **Bow lantern**: small bronze cage fixture attached to the existing kayak transform, warm emissive glass, one inverse-square point light (8 m range, no additional shadow map) and a matching water specular contribution. Auto fades it on around dusk and off in daylight; On/Off overrides are under Living sky → Sky → Bow lantern. No lighting is baked permanently into the boat. Lantern is intentionally not a powerful searchlight. The point light does not cast dynamic shadows.
+- **Fireflies**: one 18/32-instance warm emissive batch with individual intermittent pulses and slow bank-side flight. Natural mode requires warm-season, >8°C conditions and darkness. The September default may not be eligible. The labelled Warm-night preview bypasses season/temperature eligibility but still needs darkness; Off hides them. These are approximate northern riparian firefly behavior, not a surveyed species population. They do not add dozens of point lights.
+- **Leaves**: one 18/32-instance batch of small leaf geometry. Persistent positions advect through the same obstacle-aware current field as the boat, swirl in eddies, bob on the actual water-height query and recycle outside the viewing neighborhood. Brown/olive/gold variation, shadow receiving and ordinary scene reflections are retained. No new leaf fluid solver.
+- **Fish bed shadows**: up to eight low-opacity feathered contact silhouettes follow the existing grayling agents and solar direction onto the riverbed, diminishing with separation and hidden at night. Existing real fish geometry and shadow casting remain. These are subtle bed-contact approximations, not dark decals painted onto the water surface.
+- **Wet banks**: shoreline-height-based albedo darkening and lower roughness extend the existing scanned-rock wet shading to terrain. Existing rock clearcoat/wetness remains, not a second rock overlay.
+- **Shoreline foam**: a faint broken, time-varying foam term reuses optical water depth at bank/rock intersections. Not a thick permanent white outline or a new foam particle pass.
+
+## Existing systems preserved
+Recorded river, water/paddle contact and wind/rustling sound already existed, including mute, gesture-based unlock and contact-driven splash sounds. Existing conifer, birch, fern, grass and detailed forest wind sway remains active. No duplicate ambient loops or second foliage animation system was added. Kayak physics, buoyancy, collisions, fish behavior and paddle disturbances are unchanged.
+
+## Performance and verification
+Fixed-size instance batches, one non-shadow-casting practical light, shared sky/weather/current clocks and existing water texture/depth reads. There is added draw, vertex, lighting and CPU work; no claim of zero cost or hardware FPS equivalence. No new downloads or texture assets are needed; small glow/shadow textures are generated once.
+
+`tests/river-ambience.mjs` validates both WebGL2 and WebGPU full-scene frames for noon, night, night-off and dawn. It checks Auto/On/Off controls, AgX selection, dark-only preview visibility and nonzero current-advection displacement. GL/GPU checks passed without captured errors; kayak physics and production build passed. Optional `--capture` writes small GL diagnostic images for inspection. No added shadow maps or postprocessing passes. Generated dist is removed after build.

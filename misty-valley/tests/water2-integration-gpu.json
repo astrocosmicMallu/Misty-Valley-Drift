@@ -1,0 +1,159 @@
+{
+  "backends": [
+    {
+      "gpu": true,
+      "errors": [],
+      "bad": [],
+      "checks": [
+        {
+          "interaction": {
+            "distance": 3.764660229058086,
+            "contacts": 9,
+            "spray": 11,
+            "solver": {
+              "steps": 4,
+              "resets": 1,
+              "impulses": 19,
+              "maxHeight": 0.011790845543146133,
+              "maxVelocity": 0.14032433927059174
+            }
+          }
+        },
+        {
+          "s": 52,
+          "solar": [
+            3.8,
+            2.80405955331548,
+            1.629023887094788
+          ],
+          "local": {
+            "steps": 7,
+            "resets": 2,
+            "impulses": 27,
+            "maxHeight": 0.001054351800121367,
+            "maxVelocity": 0.03089781478047371
+          },
+          "counts": [
+            52,
+            61
+          ],
+          "fish": [
+            "Oncorhynchus clarkii clarkii",
+            "Oncorhynchus mykiss"
+          ]
+        },
+        {
+          "s": 55,
+          "solar": [
+            3.8,
+            2.80405955331548,
+            1.629023887094788
+          ],
+          "local": {
+            "steps": 10,
+            "resets": 2,
+            "impulses": 35,
+            "maxHeight": 0.002342915628105402,
+            "maxVelocity": 0.03010695055127144
+          },
+          "counts": [
+            52,
+            61
+          ],
+          "fish": [
+            "Oncorhynchus clarkii clarkii",
+            "Oncorhynchus mykiss"
+          ]
+        },
+        {
+          "s": 160,
+          "solar": [
+            3.8,
+            2.80405955331548,
+            1.629023887094788
+          ],
+          "local": {
+            "steps": 13,
+            "resets": 3,
+            "impulses": 43,
+            "maxHeight": 0.0010620221728459,
+            "maxVelocity": 0.03112148866057396
+          },
+          "counts": [
+            52,
+            61
+          ],
+          "fish": [
+            "Oncorhynchus clarkii clarkii",
+            "Oncorhynchus mykiss"
+          ]
+        },
+        {
+          "s": 520,
+          "solar": [
+            4.4,
+            4.017634067882481,
+            3.24680579857582
+          ],
+          "local": {
+            "steps": 16,
+            "resets": 4,
+            "impulses": 51,
+            "maxHeight": 0.0010099001228809357,
+            "maxVelocity": 0.029601354151964188
+          },
+          "counts": [
+            52,
+            61
+          ],
+          "fish": [
+            "Oncorhynchus clarkii clarkii",
+            "Oncorhynchus mykiss"
+          ]
+        },
+        {
+          "s": 990,
+          "solar": [
+            3.1,
+            1.6531568524052365,
+            0.624824386729896
+          ],
+          "local": {
+            "steps": 19,
+            "resets": 5,
+            "impulses": 60,
+            "maxHeight": 0.0010472809663042426,
+            "maxVelocity": 0.030691638588905334
+          },
+          "counts": [
+            52,
+            61
+          ],
+          "fish": [
+            "Oncorhynchus clarkii clarkii",
+            "Oncorhynchus mykiss"
+          ]
+        },
+        {
+          "balanced": "Balanced"
+        },
+        {
+          "snapshot": {
+            "error": 0.0000012676362548063279,
+            "top": 2691,
+            "ior": 1.333,
+            "vertices": 37690
+          }
+        }
+      ],
+      "initial": {
+        "backend": "WEBGPU",
+        "nearVertices": 41377,
+        "trees": [
+          620,
+          420
+        ]
+      }
+    }
+  ]
+}

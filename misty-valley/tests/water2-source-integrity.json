@@ -1,0 +1,20 @@
+{
+  "changed": [
+    "src/main.ts",
+    "src/engine/traceSnapshot.ts",
+    "src/world/tactileWater.ts",
+    "src/world/surfaceCrests.ts",
+    "src/world/current.ts",
+    "src/world/caustics.ts",
+    "src/world/flowCues.ts",
+    "src/world/water.ts",
+    "src/game/kayak.ts",
+    "src/game/buoyancy.ts"
+  ],
+  "added": [
+    "src/world/waveField.ts",
+    "src/world/localWater.ts"
+  ],
+  "all_runtime_assets_unchanged": true,
+  "forest_mountains_riverbed_setup_audio_unchanged": true
+}

@@ -1,0 +1,32 @@
+{
+  "sources": {
+    "mesh": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/3dobjs/base.obj",
+    "rig_reference": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/rigs/default.mhskel",
+    "weights_reference": "https://raw.githubusercontent.com/makehumancommunity/makehuman/master/makehuman/data/rigs/default_weights.mhw",
+    "skin": "https://download.tuxfamily.org/makehuman/assets/1.2/base/skins/textures/young_lightskinned_male_diffuse.png",
+    "license": "https://github.com/makehumancommunity/makehuman/blob/master/LICENSE.md",
+    "license_change": "https://static.makehumancommunity.org/makehuman/releases/releases_120.html"
+  },
+  "license": "CC0 for bundled base mesh, skeleton, weights, texture; not the MakeHuman application software",
+  "modifications": "Cropped anatomy; canonicalized arm rest pose; Catmull-Clark subdivision; seated clothed lower-body/torso pose; resized WebP albedo; photo-derived normal; see tools/prepare_paddler_body.py",
+  "runtime_sha256": {
+    "seated-torso.json": "df07f9bbb564e0d4758d5bc9666ae75f1d50430e8c04e1a03869127586772225",
+    "LICENSE.md": "edd99571ca62698f78c943fd4fffb159a413c315fa0d4819d3cec5cadaf8b4f1",
+    "woven-normal.webp": "0b46b616a6dd6cc661a7f0b0c9603b36114970bba7556ab21eb3d1c32f7a44c1",
+    "seated-legs.json": "ae53c1f10cc27fcf5950998d6cf356cabb32119fcbc801e28009035541f0707f"
+  },
+  "source_sha256": {
+    "skin.png": "862a26e335e958b70534cb5f0d7c47ef30ab148a56c42b3e9da969cf76f12963",
+    "base.obj": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+    "default.mhskel": "99f179bce0aa850b45d4191a1d0d234c5851f881c057439470ded3bddf729a24",
+    "default_weights.mhw": "0f3641d651ae3d00ad6b4ccee43142edb109d3bd909d27d9e4139ef1beed8625",
+    "LICENSE.md": "edd99571ca62698f78c943fd4fffb159a413c315fa0d4819d3cec5cadaf8b4f1",
+    "skin-material.mhmat": "f18814b85d279d3c6855d6f46be1f05f80d2923a2bea7b967287f48690204327"
+  },
+  "retired_runtime_sha256": {
+    "body-skin.webp": "954979b1a31e752b6757f534c660010d1ee21bfce21cff38ebeb8768e74de481",
+    "body-normal.webp": "25535dc62b35399af9c6f217b63cdef2a5d32561b0b5ea58795e89f8e56ea281",
+    "anatomical-arm.json": "901a0f2bd13edd36993c7386507190c573b7d393c2a0b6cb61f0efd36f3af824"
+  },
+  "runtime_status": "Seated clothed legs and torso only. Arm geometry and skin maps removed from runtime."
+}

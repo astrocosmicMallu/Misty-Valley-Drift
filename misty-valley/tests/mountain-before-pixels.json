@@ -1,0 +1,26 @@
+{
+  "mode": "before",
+  "errors": [],
+  "captures": [
+    {
+      "s": 0,
+      "w": 400,
+      "h": 275,
+      "backend": "WEBGPU",
+      "min": 2,
+      "max": 251.33333333333334,
+      "mean": 90.43607272727319,
+      "nonzeroFraction": 1
+    },
+    {
+      "s": 1,
+      "w": 400,
+      "h": 275,
+      "backend": "WEBGPU",
+      "min": 20.333333333333332,
+      "max": 249.66666666666666,
+      "mean": 145.4861636363492,
+      "nonzeroFraction": 1
+    }
+  ]
+}

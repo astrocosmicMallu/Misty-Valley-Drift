@@ -1,0 +1,56 @@
+{
+  "out": {
+    "dialog": true,
+    "active": true,
+    "status": "Denser forest active. Original forest and river retained.",
+    "trees": [
+      {
+        "name": "Dense forest trees.glb 0",
+        "count": 62,
+        "shadows": false
+      },
+      {
+        "name": "Dense forest trees.glb 0",
+        "count": 62,
+        "shadows": false
+      },
+      {
+        "name": "Dense forest trees.glb 1",
+        "count": 62,
+        "shadows": false
+      },
+      {
+        "name": "Dense forest trees.glb 1",
+        "count": 62,
+        "shadows": false
+      },
+      {
+        "name": "Dense forest bush.glb 0",
+        "count": 55,
+        "shadows": false
+      },
+      {
+        "name": "Dense forest bush.glb 1",
+        "count": 55,
+        "shadows": false
+      },
+      {
+        "name": "Dense forest billboard.glb 0",
+        "count": 180,
+        "shadows": false
+      },
+      {
+        "name": "Dense forest billboard.glb 1",
+        "count": 180,
+        "shadows": false
+      }
+    ],
+    "restored": true,
+    "backend": "WebGLBackend"
+  },
+  "bad": {
+    "active": false,
+    "status": "Forest not applied: Could not download bush.glb; check your connection. Original forest retained."
+  },
+  "errors": []
+}

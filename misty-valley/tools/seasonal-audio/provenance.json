@@ -1,0 +1,38 @@
+[
+  {
+    "name": "crickets",
+    "url": "https://opengameart.org/sites/default/files/cricketsounds090613_0.mp3",
+    "page": "https://opengameart.org/content/cricket-sounds",
+    "author": "syncopika",
+    "license": "CC0",
+    "source_sha256": "ff4b4dea272038a22442b50bd3887548942fa3791fedc6a68e7bf99810e48b1d",
+    "runtime_sha256": "b2d60830de79938de96c3d00ea4c5b80b694c9ff00e7e91649d05dafd0e31b30",
+    "bytes": 174528,
+    "duration": 24.0,
+    "changes": "mono, excerpt from 12s, 1400-9000Hz bandpass, 32kHz, peak level, edge fades, MP3"
+  },
+  {
+    "name": "deer",
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/96/Elkbellow.ogg",
+    "page": "https://commons.wikimedia.org/wiki/File:Elkbellow.ogg",
+    "author": "U.S. Fish and Wildlife Service",
+    "license": "Public domain US federal work",
+    "source_sha256": "10416a7d5f8e827d6df782d1805314409e343a90ed29afd698280feadf79353d",
+    "runtime_sha256": "6bf71841f4615a2cb2f24793e5a53638ae6a9d8880d0f803e2448eba0e54966f",
+    "bytes": 46836,
+    "duration": 6.3,
+    "changes": "mono, excerpt from 0s, 90-4200Hz bandpass, 32kHz, peak level, edge fades, MP3"
+  },
+  {
+    "name": "frogs",
+    "url": "https://www.umesc.usgs.gov/terrestrial/amphibians/armi/frog_calls/woodfrog.wav",
+    "page": "https://www.umesc.usgs.gov/terrestrial/amphibians/armi/frog_calls.html",
+    "author": "USGS Upper Midwest Environmental Sciences Center",
+    "license": "Public domain US federal work",
+    "source_sha256": "9fdd8997c3bb41b05cef7cb8b62179d348978dfe4d6c445d52fa79f586274210",
+    "runtime_sha256": "7706c7d5063b9af826cbc0b3f5e753465006fc211abb96a0cc7d3670b383e262",
+    "bytes": 48420,
+    "duration": 6.0,
+    "changes": "mono, excerpt from 0s, 180-6500Hz bandpass, 32kHz, peak level, edge fades, MP3"
+  }
+]

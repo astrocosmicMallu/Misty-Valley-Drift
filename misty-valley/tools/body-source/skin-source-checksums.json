@@ -1,0 +1,12 @@
+{
+  "original_png_sha256": "862a26e335e958b70534cb5f0d7c47ef30ab148a56c42b3e9da969cf76f12963",
+  "original_png_bytes": 3693828,
+  "lossless_webp_sha256": "4107302da4f3c0a13130dcb229762b739a1675ae682b31929f7ac8184b99e569",
+  "lossless_webp_bytes": 2846230,
+  "rgb_pixel_sha256": "4a11030c1016219eddb4c3c9c0ba9e5b1630ba60ada90aa8b6971581c53935d4",
+  "dimensions": [
+    2048,
+    2048
+  ],
+  "original_source": "https://download.tuxfamily.org/makehuman/assets/1.2/base/skins/textures/young_lightskinned_male_diffuse.png"
+}

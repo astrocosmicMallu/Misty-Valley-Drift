@@ -1,0 +1,39 @@
+{
+  "changedFiles": [
+    "src/engine/journeyLighting.ts",
+    "src/engine/solar.ts",
+    "src/world/atmosphere.ts",
+    "src/world/water.ts",
+    "src/world/mountains.ts",
+    "src/ui/style.css"
+  ],
+  "unchangedExistingFiles": 116,
+  "allRuntimeAssetsUnchanged": true,
+  "forestAndGameplaySourcesUnchanged": true,
+  "mountainGeometryGenerationByteIdentical": true,
+  "resolvedWaveAndContactPhysicsUnchanged": true,
+  "sceneLatitude": 62,
+  "circumhorizontalArcNaturallyEligible": false,
+  "webgl": "PASS",
+  "nativeWebGPU": "PASS",
+  "seasonMouseTouchAndMeteorLifetime": "PASS",
+  "hydrologicalShelterRange": [
+    0,
+    254
+  ],
+  "modelLongRun": {
+    "eligibleHours": 2000,
+    "nacreousEncounters": 16
+  },
+  "phenomenonShaderImages": "PASS",
+  "build": "PASS",
+  "existingLivingSkyRegression": "PASS WebGL + native WebGPU, motion/deformation/occlusion/parity",
+  "newModules": [
+    "src/world/phenomenaModel.ts",
+    "src/world/skyPhenomena.ts",
+    "src/world/phenomenaShader.ts",
+    "src/world/calmWater.ts"
+  ],
+  "dayNightMouseTouchRegression": "PASS",
+  "kayakPhysicsRegression": "PASS"
+}

@@ -1,0 +1,3 @@
+import * as T from 'three/webgpu';import {uniform} from 'three/tsl';import {OptionalRiverPack} from '../src/world/optionalRiverPack';
+const scene=new T.Scene(),camera=new T.PerspectiveCamera(),geom=new T.BoxGeometry(),rocks=new T.InstancedMesh(geom,new T.MeshBasicMaterial(),1),pebbles=new T.InstancedMesh(geom,new T.MeshBasicMaterial(),1);
+const land:any={rocks,pebbles,grass:new T.Group(),ferns:new T.Group(),windClock:uniform(0),start:0};const renderer:any={initTextureAsync:async()=>{},compileAsync:async()=>{}};const pack=new OptionalRiverPack(scene,renderer,camera,land);(pack as any).update=()=>{};(window as any).fixture={pack,scene};

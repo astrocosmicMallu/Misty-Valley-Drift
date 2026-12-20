@@ -1,0 +1,27 @@
+{
+  "forward": {
+    "input": true,
+    "distance": 0.7642408522151162,
+    "side": -1,
+    "contacts": 4,
+    "speed": 0.7526630155264903,
+    "grips": {
+      "maxReachRatio": 0.9885666026676668,
+      "gripError": 0
+    }
+  },
+  "reverse": {
+    "input": true,
+    "direction": -1,
+    "speed": 0.5416443694817059
+  },
+  "single": {
+    "left": true,
+    "right": false,
+    "side": 1,
+    "direction": 1,
+    "heading": 0.30652519640059933
+  },
+  "look": 0.15,
+  "errors": []
+}

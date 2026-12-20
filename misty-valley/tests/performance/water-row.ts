@@ -1,0 +1,2 @@
+import {LocalWater} from '../../src/world/localWater';import {LocalWater as ReferenceWater} from './referenceLocalWater';import * as current from '../../src/world/current';import * as reference from './referenceCurrentBeforeWater';import {setRiverConditions} from '../../src/world/riverConditions';import {groundYInChannel} from '../../src/world/riverProfile';
+(window as any).waterRow={LocalWater,ReferenceWater,current,reference,setRiverConditions,groundYInChannel};

@@ -1,0 +1,45 @@
+{
+  "modified": [
+    "src/main.ts",
+    "src/engine/traceSnapshot.ts",
+    "src/world/landscape.ts",
+    "src/world/tactileWater.ts",
+    "src/world/current.ts",
+    "src/world/aquaticLife.ts",
+    "src/world/caustics.ts",
+    "src/world/flowCues.ts",
+    "src/world/water.ts",
+    "src/world/riverbed.ts",
+    "src/world/fish.ts",
+    "src/world/calmWater.ts"
+  ],
+  "added": [
+    "src/world/ecologyGeometry.ts",
+    "src/world/riverEcology.ts",
+    "src/world/riverLighting.ts",
+    "src/world/bankRoots.ts"
+  ],
+  "deleted": [],
+  "unchangedOriginals": 115,
+  "publicAssetsUnchanged": true,
+  "kayakMechanicsUnchanged": true,
+  "atmosphereAndLightingControlsUnchanged": true,
+  "finalHashes": {
+    "src/main.ts": "6eb0041b4a37951577d393bf7042b7ffa8d14b93c17c3d5826d0fe60d25a0d57",
+    "src/engine/traceSnapshot.ts": "db6114e659a7bce773cb467bc061dc4b17e49871ddd02f41a8b4352c2d9073d8",
+    "src/world/landscape.ts": "b7f2dd7bb557c473f2aa33e2735ec5ca8d6c3ffb8f7eed0e481c5210c622a251",
+    "src/world/tactileWater.ts": "dd74a3f2ae72b264b95e9c760d94cd32bca262c5229beba2ffec0b3e8d50b8e7",
+    "src/world/current.ts": "93499b5e9dee08c75498d42292a0d4853ee6377444ffa558ca247ffd8cfefe84",
+    "src/world/aquaticLife.ts": "900c503fb136955c17ad89d73b1a2526094140adfa15594e94dfbb575241a8eb",
+    "src/world/caustics.ts": "d2b17a16e7b52fdc13ba873da36f898bf729b458acb53c259dd1a2896bb8ad0d",
+    "src/world/flowCues.ts": "85fefbfee5d659540971dd222198f118c50a14a6d3475217f317589d42ed07e4",
+    "src/world/water.ts": "8dfb19c057c67ceaeba96a0f9a7a1a1cec3c2a730cece5490c83a86500da1a1f",
+    "src/world/riverbed.ts": "6dbe839c74995568dd85b6de6a0afca6648d14dc59a302a656362ed2ad920614",
+    "src/world/fish.ts": "b3e3401a5e10b662cfca222dc8a4541cc7f2d22a88807b21e98b388d88663abc",
+    "src/world/calmWater.ts": "1f693efefde7860e5f4c33ede5bfc5b53401c7d2865fb3e0254a47dc7e4ebeaf",
+    "src/world/ecologyGeometry.ts": "1debc38f709a0bc960f82d16b3554ea24624f04229c097eefc548878f61c8864",
+    "src/world/riverEcology.ts": "9fa551ecdce21d97c217db05c6706a450d73e646120c3290a048d60290cd67d6",
+    "src/world/riverLighting.ts": "3d4cfede03e2e09b9747ca3c705cdac1a43ac8356ba28604c25adc40889191ab",
+    "src/world/bankRoots.ts": "db8a1ca5fbaba19fdb6894d604dee9247fc3ee6393a8161f7a84978bf3b07c35"
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "result": {
+    "loaded": true,
+    "batches": 4,
+    "status": "Optimized pack active · fixed near-bank budgets · slowdown guard on."
+  },
+  "failed": {
+    "loaded": false,
+    "status": "Pack not applied: Could not download fern.glb; check your connection and retry. Bundled scenery retained.",
+    "otherCached": true
+  }
+}

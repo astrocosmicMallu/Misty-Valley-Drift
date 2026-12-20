@@ -1,0 +1,16 @@
+{
+  "version": 2,
+  "files": [
+    {
+      "file": "doe.glb",
+      "bytes": 2218832,
+      "sha256": "afa1fb7c6b71daf080e2ed5ee24533a983ebe443c643a6b5516e17c584391121"
+    },
+    {
+      "file": "shrike.glb",
+      "bytes": 3972608,
+      "sha256": "3a3bc132945cc2ce555edeeed090a529899c8ec9341cf5ae9c53fc26ea4f5831"
+    }
+  ],
+  "totalBytes": 6191440
+}

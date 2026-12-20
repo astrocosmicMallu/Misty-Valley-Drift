@@ -1,0 +1,20 @@
+{
+  "res": {
+    "first": {
+      "active": "25mb",
+      "model": true,
+      "status": "25 MB limit · 1024px pack active · 4.52 MB pack. Bundled water, sky and trees retained."
+    },
+    "second": {
+      "active": "200mb",
+      "boulder": true,
+      "status": "200 MB limit · nature pack active · 7.16 MB pack. Bundled water, sky and trees retained."
+    },
+    "backend": "WebGLBackend"
+  },
+  "error": {
+    "active": null,
+    "status": "Pack not applied: Could not download boulder.glb; check your connection and retry. Bundled scene retained."
+  },
+  "errors": []
+}

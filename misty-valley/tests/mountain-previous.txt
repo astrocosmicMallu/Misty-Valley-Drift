@@ -1,0 +1,66 @@
+import * as T from 'three/webgpu';
+import {positionWorld,positionGeometry,normalLocal,cameraPosition,texture,vec3,vec2,mix,color,attribute,sin,float,bumpMap} from 'three/tsl';
+import type {Assets} from '../engine/setup';
+// Authored glacial massifs + deterministic weathering. Not a surveyed DEM.
+const hash=(x:number,z:number,seed:number)=>{const n=Math.sin(x*127.1+z*311.7+seed*73.7)*43758.5453;return n-Math.floor(n)};
+function noise(x:number,z:number,seed:number){const i=Math.floor(x),j=Math.floor(z);let u=x-i,v=z-j;u=u*u*(3-2*u);v=v*v*(3-2*v);return T.MathUtils.lerp(T.MathUtils.lerp(hash(i,j,seed),hash(i+1,j,seed),u),T.MathUtils.lerp(hash(i,j+1,seed),hash(i+1,j+1,seed),u),v)}
+function crestHeight(x:number,layer:number){
+ // Asymmetric summits, buttress shoulders and inter-peak cols, not equal cones.
+ const points=[[-540,72],[-420,128],[-351,173],[-307,133],[-257,149],[-202,105],[-151,167],[-111,145],[-65,94],[-15,22],[32,9],[76,35],[118,113],[157,159],[205,137],[248,187],[282,151],[328,162],[374,123],[422,173],[540,89]];
+ x+=layer===1?-24:layer===2?21:0;
+ let h=0;for(let i=0;i<points.length-1;i++){const [x0,y0]=points[i],[x1,y1]=points[i+1];if(x>=x0&&x<=x1){const u=(x-x0)/(x1-x0);h=T.MathUtils.lerp(y0,y1,u);break}}
+ const teeth=(noise(x*.075,0,layer+81)-.5)*17+(noise(x*.19,1,layer+18)-.5)*5;
+ return (h+teeth*T.MathUtils.smoothstep(h,45,110))*(1+layer*.10);
+}
+export function buildMountains(scene:T.Scene,a:Assets,mobile:boolean){const out:T.Mesh[]=[];
+ for(let layer=0;layer<3;layer++){
+ const nx=mobile?192:360,nz=mobile?44:80,g=new T.PlaneGeometry(1040,180,nx,nz);g.rotateX(-Math.PI/2);const p=g.attributes.position,colors=new Float32Array(p.count*3),habitat=new Float32Array(p.count*2);
+ for(let i=0;i<p.count;i++){
+ const x=p.getX(i),z=p.getZ(i),seed=layer+7;const crest=-27+Math.sin(x*.009+layer)*12+Math.sin(x*.032+layer)*5;
+ const dx=z-crest,shoulder=(dx<0?42:33)+(noise(x*.038,0,seed+19)-.5)*14;
+ // Steep glacial headwall over a broad scree apron, with irregular buttresses.
+ const wall=1/(1+Math.pow(Math.abs(dx)/shoulder,3.5));
+ const talus=Math.exp(-Math.abs(dx)/80)*.19;
+ const large=noise(x*.022,z*.019,seed),medium=noise(x*.075,z*.05,seed+1),fine=noise(x*.23,z*.18,seed+2);
+ const channel=Math.pow(Math.max(0,Math.sin(x*.14+noise(x*.027,z*.022,seed)*3+z*.036)),12);
+ const weather=(large-.5)*24+(medium-.5)*14+(fine-.5)*3.5-channel*(12+Math.max(0,dx)*.14);
+ let y=crestHeight(x,layer)*(wall*.83+talus)+weather*Math.sqrt(wall)-19;
+ // Bedding ledges: a small geometric perturbation, not a sine-wave silhouette.
+ const bedding=y+x*.075+Math.sin(x*.017)*2+Math.sin(z*.033)*1.3;
+ y-=T.MathUtils.smoothstep((bedding%8+8)%8,6.8,8)*1.3*wall;
+ p.setY(i,y);
+ const mineral=noise(x*.035,z*.05,seed)*.18,c=new T.Color().setRGB(.49+mineral,.47+mineral,.42+mineral);c.toArray(colors,i*3);
+ }
+ g.computeVertexNormals();const normals=g.attributes.normal;
+ for(let i=0;i<p.count;i++){
+ const h=p.getY(i),slope=normals.getY(i),x=p.getX(i),z=p.getZ(i);
+ // Broken snow pockets are favoured by high, retaining slopes and shaded gullies.
+ const exposure=noise(x*.043,z*.067,32),wind=noise(x*.13,z*.09,17);
+ const snow=T.MathUtils.smoothstep(h+exposure*22+wind*7,107+layer*4,143+layer*4)*T.MathUtils.smoothstep(slope,.18,.67);
+ const forest=(1-T.MathUtils.smoothstep(h+exposure*9,20,58))*T.MathUtils.smoothstep(slope,.37,.83);
+ habitat[i*2]=snow;habitat[i*2+1]=forest;
+ }
+ // Concave drainage cuts retain darker mineral/weathering deposits.
+ for(let j=1;j<nz;j++)for(let k=1;k<nx;k++){const i=j*(nx+1)+k;const neighbour=(p.getY(i-1)+p.getY(i+1)+p.getY(i-nx-1)+p.getY(i+nx+1))*.25;const cavity=T.MathUtils.clamp((neighbour-p.getY(i))*.13,0,.38);colors[i*3]*=1-cavity;colors[i*3+1]*=1-cavity;colors[i*3+2]*=1-cavity}
+ g.setAttribute('color',new T.BufferAttribute(colors,3));g.setAttribute('mountainHabitat',new T.BufferAttribute(habitat,2));
+ const mat=new T.MeshStandardNodeMaterial({roughness:.92,envMapIntensity:1.35,fog:false});
+ const q=positionGeometry,weights=normalLocal.abs().pow(4);const w=weights.div(weights.x.add(weights.y).add(weights.z));
+ // Triplanar rock prevents the old XZ-only texture stretching down vertical cliffs.
+ const rock=texture(a['rock-color'],q.yz.mul(.048)).rgb.mul(w.x).add(texture(a['rock-color'],q.xz.mul(.048)).rgb.mul(w.y)).add(texture(a['rock-color'],q.xy.mul(.048)).rgb.mul(w.z));
+ const warpedHeight=q.y.add(q.x.mul(.075)).add(sin(q.x.mul(.017)).mul(2)).add(sin(q.z.mul(.033)).mul(1.3));
+ const bedding=sin(warpedHeight.mul(2*Math.PI/8)).mul(.5).add(.5).pow(10);
+ const fineSeam=sin(warpedHeight.mul(2*Math.PI/1.7)).mul(.5).add(.5).pow(18);
+ const rockTint=rock.mul(1.7).mul(attribute('color','vec3')).mul(float(1).sub(bedding.mul(.26)).sub(fineSeam.mul(.10)));
+ mat.normalNode=bumpMap(rock.r,float(.8));
+ const habitatNode=attribute('mountainHabitat','vec2');
+ const forest=mix(color('#253d2a'),color('#496044'),rock.r.clamp(0,1));
+ const land=mix(rockTint,forest,habitatNode.y.mul(.82));
+ const snow=mix(color('#a7bfcb'),color('#e3e8e5'),normalLocal.y.clamp(0,1));
+ const surface=mix(land,snow,habitatNode.x);
+ // Aerial perspective belongs after the mineral/snow tint, not below vertex colours.
+ const haze=positionWorld.distance(cameraPosition).mul(-.00085).exp().oneMinus().clamp(0,.66);
+ // Share the existing chapter fog uniform on both WebGPU and WebGL.
+ mat.colorNode=mix(surface,scene.userData.journeyFog.fogTint,haze);
+ const mesh=new T.Mesh(g,mat);mesh.name=`Stratified glacial massif ${layer+1}`;mesh.position.set(0,0,-300-layer*65);mesh.userData.relief=true;mesh.userData.features=['buttresses','bedding','talus','slope-snow','triplanar-rock'];g.computeBoundingBox();scene.add(mesh);out.push(mesh);
+ }return out;
+}

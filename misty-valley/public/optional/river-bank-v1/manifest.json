@@ -1,0 +1,90 @@
+{
+  "version": 1,
+  "source": "https://archive.org/details/River_assets",
+  "credit": "Poly Haven CC0; alpha masks restored from original Poly Haven source",
+  "files": [
+    {
+      "name": "moss.glb",
+      "bytes": 104476
+    },
+    {
+      "name": "grass.glb",
+      "bytes": 317712
+    },
+    {
+      "name": "weed.glb",
+      "bytes": 223216
+    },
+    {
+      "name": "fern.glb",
+      "bytes": 110148
+    },
+    {
+      "name": "coast_sand_rocks_02-arm.webp",
+      "bytes": 48510
+    },
+    {
+      "name": "coast_sand_rocks_02-color.webp",
+      "bytes": 67730
+    },
+    {
+      "name": "coast_sand_rocks_02-normal.webp",
+      "bytes": 119914
+    },
+    {
+      "name": "dry_river_pebbles-arm.webp",
+      "bytes": 58408
+    },
+    {
+      "name": "dry_river_pebbles-color.webp",
+      "bytes": 79774
+    },
+    {
+      "name": "dry_river_pebbles-normal.webp",
+      "bytes": 109232
+    }
+  ],
+  "models": [
+    {
+      "id": "moss",
+      "asset": "moss_01",
+      "node": "moss_01_a_LOD0",
+      "target": 24,
+      "original": 24,
+      "triangles": 24,
+      "height": 0.025953780859708786,
+      "bytes": 104476
+    },
+    {
+      "id": "grass",
+      "asset": "grass_medium_01",
+      "node": "grass_medium_01_tall_a_LOD0",
+      "target": 290,
+      "original": 290,
+      "triangles": 290,
+      "height": 0.3225463912822306,
+      "bytes": 317712
+    },
+    {
+      "id": "weed",
+      "asset": "weed_plant_02",
+      "node": "weed_plant_02_c_LOD0",
+      "target": 450,
+      "original": 1766,
+      "triangles": 449,
+      "height": 0.05492379714269191,
+      "bytes": 223216
+    },
+    {
+      "id": "fern",
+      "asset": "fern_02",
+      "node": "fern_02_a",
+      "target": 600,
+      "original": 784,
+      "triangles": 599,
+      "height": 0.28671941347420216,
+      "bytes": 110148
+    }
+  ],
+  "totalBytes": 1239120
+}

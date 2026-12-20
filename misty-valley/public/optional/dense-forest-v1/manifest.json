@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "name": "billboard.glb",
+      "bytes": 919104,
+      "sha256": "6253ae06671ca45ce3eca7097a0b130573a1ca19f3e3ebb2bcf86e89ffcff75c"
+    },
+    {
+      "name": "trees.glb",
+      "bytes": 714408,
+      "sha256": "f95c26b718bd1309e89418564c980268a24dd9c653e06f3646cea4686a9f6671"
+    },
+    {
+      "name": "bush.glb",
+      "bytes": 1614612,
+      "sha256": "c0b740b3a0e25ee577520e4aed7340bb13b2863805fab6f9bd2c29ce97e55098"
+    }
+  ],
+  "totalBytes": 3248124
+}

@@ -1,0 +1,11 @@
+{
+  "backends": [
+    {
+      "gpu": false,
+      "errors": [],
+      "bad": [],
+      "checks": [],
+      "failure": "Error: page.waitForFunction: Target page, context or browser has been closed"
+    }
+  ]
+}

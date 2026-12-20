@@ -1,0 +1,22 @@
+{
+  "tools/body-source/base.obj": {
+    "sha256": "8e761e6624b8f54536409135d1636da63b32486a90d4897f84e121d144f6fb4c",
+    "original_bytes": 1749303,
+    "compressed_bytes": 533926
+  },
+  "tools/body-source/default_weights.mhw": {
+    "sha256": "0f3641d651ae3d00ad6b4ccee43142edb109d3bd909d27d9e4139ef1beed8625",
+    "original_bytes": 897521,
+    "compressed_bytes": 238468
+  },
+  "tools/body-source/default.mhskel": {
+    "sha256": "99f179bce0aa850b45d4191a1d0d234c5851f881c057439470ded3bddf729a24",
+    "original_bytes": 117790,
+    "compressed_bytes": 9546
+  },
+  "tools/stars-source.json": {
+    "sha256": "0297b8fa3adfbce1dc26566f61c4abcc1df4f29c6a28729ca06b56d1c6d25602",
+    "original_bytes": 656721,
+    "compressed_bytes": 90352
+  }
+}

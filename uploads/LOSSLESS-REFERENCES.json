@@ -1,0 +1,61 @@
+{
+  "notes": "Pixel-identical lossless WebP reference images; source PNG encodings were removed to save workspace space. Original file hashes and decoded pixel hashes are recorded for provenance. No runtime game image was modified.",
+  "images": [
+    {
+      "original": "N.png",
+      "original_sha256": "ee4e149315f01b732eb6ba1b3a2d05a46d41de5e458f4af5bd840cf853eece43",
+      "original_bytes": 1931295,
+      "lossless_reference": "N.webp",
+      "webp_sha256": "9a39a9d56670e0382438a11bbad0c8afc07e04833f5fe2ee21d4ae4967a6121b",
+      "webp_bytes": 1273266,
+      "size": [
+        1344,
+        756
+      ],
+      "mode": "RGB",
+      "pixel_sha256": "340e7b3d9b4c750d511c727b39215ad014518938507acbb75ff8a28af023abf0"
+    },
+    {
+      "original": "N1.png",
+      "original_sha256": "b775194720e2d189b7ec1f86f337b8f6f66920c1b33a58ffc2b7e82b8392c2eb",
+      "original_bytes": 1784131,
+      "lossless_reference": "N1.webp",
+      "webp_sha256": "ca3299ded9c7332cad1d48e09f9d45e4114645d99f78f8c883d15d4deeddbdd7",
+      "webp_bytes": 1163246,
+      "size": [
+        1344,
+        756
+      ],
+      "mode": "RGB",
+      "pixel_sha256": "a435ff7952ca9dfd9bb00f19b822a46f6d92eb6498b84645b79b50bc5284f381"
+    },
+    {
+      "original": "N2.png",
+      "original_sha256": "2f9a6712ddb6ad18c274603a8098026fad495a8ebedb3100138e4a676777e0b2",
+      "original_bytes": 2046916,
+      "lossless_reference": "N2.webp",
+      "webp_sha256": "5a4b964f73d93e1327bf040aec197e92f3d4d1878e3e6524e86e3e72559fc6d8",
+      "webp_bytes": 1397314,
+      "size": [
+        1344,
+        756
+      ],
+      "mode": "RGB",
+      "pixel_sha256": "c8f12f331bebf770be7563ffd280ac97e2918689135430f1905588bc47d0b488"
+    },
+    {
+      "original": "N3.png",
+      "original_sha256": "27173f6e68dbedf732066e5c449eef3682e20a8745f21a18acec97a5e4880452",
+      "original_bytes": 1858436,
+      "lossless_reference": "N3.webp",
+      "webp_sha256": "9e0f4d6c8cfd57d341b3ae483e3b6318c3217ece7169c395bd9b257237b818d0",
+      "webp_bytes": 1222756,
+      "size": [
+        1344,
+        756
+      ],
+      "mode": "RGB",
+      "pixel_sha256": "337f88d56600579c914f5d8337a8f998b34a1b6893632e6db10821a934812fa2"
+    }
+  ]
+}

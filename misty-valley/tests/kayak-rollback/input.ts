@@ -1,0 +1,23 @@
+export class Input{
+ hapticsEnabled=true;pushHeld=false;padForward=false;padLeft=false;padRight=false;padBrake=false;padPush=false;steer=0;padIndex=-1;rumbleCount=0;private lastRumble=0;keys=new Set<string>();left=false;right=false;brake=false;yaw=0;pitch=0;targetYaw=0;targetPitch=0;dragging=false;pointer=-1;lastX=0;lastY=0;onPhoto=()=>{};onReset=()=>{};
+ constructor(public canvas:HTMLCanvasElement){
+ addEventListener('keydown',e=>{if(document.body.classList.contains('tracing')||(e.target instanceof HTMLElement&&e.target.matches('input,select,textarea,[contenteditable=true]')))return;if(['ArrowUp','ArrowDown','ArrowLeft','ArrowRight',' '].includes(e.key))e.preventDefault();this.keys.add(e.key.toLowerCase());if(!e.repeat&&e.key.toLowerCase()==='h')this.onPhoto();if(!e.repeat&&e.key.toLowerCase()==='r')this.onReset()});addEventListener('keyup',e=>this.keys.delete(e.key.toLowerCase()));
+ addEventListener('blur',()=>this.clear());document.addEventListener('visibilitychange',()=>this.clear());
+ canvas.addEventListener('pointerdown',e=>{if(document.body.classList.contains('tracing')||e.button!==0)return;this.dragging=true;this.pointer=e.pointerId;this.lastX=e.clientX;this.lastY=e.clientY;canvas.setPointerCapture(e.pointerId)});
+ canvas.addEventListener('pointermove',e=>{if(document.pointerLockElement===canvas){this.look(e.movementX,e.movementY);return}if(this.dragging&&e.pointerId===this.pointer){this.look(e.clientX-this.lastX,e.clientY-this.lastY);this.lastX=e.clientX;this.lastY=e.clientY}});
+ const up=()=>{this.dragging=false};canvas.addEventListener('pointerup',up);canvas.addEventListener('pointercancel',up);canvas.addEventListener('dblclick',()=>{try{canvas.requestPointerLock()?.catch(()=>{})}catch{/* Drag is always available. */}});
+ for(const [id,key] of [['left-paddle','left'],['right-paddle','right'],['brake','brake'],['push-off','pushHeld']] as const){const b=document.getElementById(id)!;b.addEventListener('pointerdown',e=>{e.preventDefault();this[key]=true;b.setPointerCapture(e.pointerId)});const release=()=>this[key]=false;b.addEventListener('pointerup',release);b.addEventListener('pointercancel',release);b.addEventListener('lostpointercapture',release)}
+ }
+ look(dx:number,dy:number){this.targetYaw=Math.max(-1.6,Math.min(1.6,this.targetYaw-dx*.003));this.targetPitch=Math.max(-.55,Math.min(.6,this.targetPitch+dy*.0024))}
+ update(dt:number){this.yaw+=(this.targetYaw-this.yaw)*(1-Math.exp(-dt*12));this.pitch+=(this.targetPitch-this.pitch)*(1-Math.exp(-dt*12))}
+ get forward(){return this.padForward||this.keys.has('w')||this.keys.has('arrowup')||(this.left&&this.right)}
+ get leftStroke(){return this.padLeft||this.left||this.keys.has('d')||this.keys.has('arrowright')}
+ get rightStroke(){return this.padRight||this.right||this.keys.has('a')||this.keys.has('arrowleft')}
+ get reverse(){return this.padBrake||this.brake||this.keys.has('s')||this.keys.has('arrowdown')}
+ get pushOff(){return this.pushHeld||this.padPush||this.keys.has('e')}
+ private pads(){try{return navigator.getGamepads?.()||[]}catch{return []}}
+ pollGamepad(dt:number){const pad=Array.from(this.pads()).find(p=>p?.connected);this.padIndex=pad?.index??-1;this.padForward=this.padLeft=this.padRight=this.padBrake=this.padPush=false;this.steer=0;if(!pad)return;const dead=(v:number)=>Math.abs(v)>.16?v:0;this.steer=dead(pad.axes[0]||0);this.padForward=(pad.axes[1]||0)<-.3||!!pad.buttons[0]?.pressed;this.padBrake=(pad.axes[1]||0)>.4||!!pad.buttons[1]?.pressed;this.padLeft=(pad.buttons[6]?.value||0)>.15||!!pad.buttons[4]?.pressed;this.padRight=(pad.buttons[7]?.value||0)>.15||!!pad.buttons[5]?.pressed;if(this.padLeft&&this.padRight)this.padForward=true;this.padPush=!!pad.buttons[2]?.pressed;this.look(dead(pad.axes[2]||0)*dt*320,dead(pad.axes[3]||0)*dt*260)}
+ rumble(strength:number,duration=90){if(!this.hapticsEnabled)return;const now=performance.now();if(now-this.lastRumble<100&&strength<.5)return;const pad=this.pads()[this.padIndex];const actuator=(pad as unknown as {vibrationActuator?:{playEffect:(type:string,effect:Record<string,number>)=>Promise<unknown>}})?.vibrationActuator;if(!actuator?.playEffect)return;this.lastRumble=now;this.rumbleCount++;try{actuator.playEffect('dual-rumble',{startDelay:0,duration:Math.min(180,duration),weakMagnitude:Math.min(.6,Math.max(0,strength)),strongMagnitude:Math.min(.4,strength*.55)}).catch(()=>{})}catch{/* Optional rumble may be blocked by browser policy. */}}
+ clear(){this.pushHeld=false;this.padForward=this.padLeft=this.padRight=this.padBrake=this.padPush=false;this.steer=0;this.keys.clear();this.left=this.right=this.brake=this.dragging=false}
+ resetLook(){this.targetYaw=this.targetPitch=this.yaw=this.pitch=0}
+}

@@ -1,0 +1,3 @@
+import {chromium} from '@playwright/test';
+const browser=await chromium.launch({headless:true,args:['--no-sandbox','--disable-webgpu','--use-angle=swiftshader']});
+const p=await browser.newPage({viewport:{width:1280,height:800}});p.on('console',m=>{if(m.type()==='error')console.log('SHADER',m.text())});p.on('pageerror',e=>console.log('ERROR',e));await p.goto('http://localhost:5173/?test=1');await p.waitForFunction(()=>document.body.classList.contains('loaded'),null,{timeout:60000});await p.screenshot({path:'tests/visual-v2.png',timeout:120000});console.log(await p.evaluate(()=>window.valley.state));await browser.close();

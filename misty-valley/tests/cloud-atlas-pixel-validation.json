@@ -1,0 +1,20 @@
+{
+  "gl": {
+    "frames": 18,
+    "errors": [],
+    "minimumPairwiseGenusPixelDifference": 3.0853598484848486,
+    "driftPixelDifference": 11.214772727272726,
+    "windFrozenEvolutionPixelDifference": 0.6012594696969698,
+    "dayNightPixelDifference": 95.79959280303031,
+    "windFrozenOffsetsEqual": true
+  },
+  "gpu": {
+    "frames": 18,
+    "errors": [],
+    "minimumPairwiseGenusPixelDifference": 1.9484375,
+    "driftPixelDifference": 10.973044507575757,
+    "windFrozenEvolutionPixelDifference": 0.920189393939394,
+    "dayNightPixelDifference": 96.55784564393939,
+    "windFrozenOffsetsEqual": true
+  }
+}

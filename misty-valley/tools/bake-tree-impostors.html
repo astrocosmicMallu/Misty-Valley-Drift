@@ -1,0 +1,7 @@
+<!doctype html><html><body><script type="module">
+import * as T from '/node_modules/three/build/three.module.js';
+import {GLTFLoader} from '/node_modules/three/examples/jsm/loaders/GLTFLoader.js';
+const model=await new GLTFLoader().loadAsync('/assets/real-trees/trees.gltf');
+const renderer=new T.WebGLRenderer({alpha:true,antialias:true,preserveDrawingBuffer:true});renderer.setSize(768,1024);renderer.setClearColor(0,0);renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1;document.body.append(renderer.domElement);
+window.bakeTrees=async()=>{const results=[];for(const species of ['fir-0','fir-1','broadleaf']){const scene=new T.Scene(),root=model.scene.children.find(o=>o.name===species+'-lod0').clone();scene.add(root);scene.add(new T.HemisphereLight(0xe9f1ee,0x414b35,2.0));const sun=new T.DirectionalLight(0xfff4dc,2);sun.position.set(6,12,10);scene.add(sun);const height=species==='broadleaf'?7.5:14;const frame=height*1.1,width=frame*.75;const camera=new T.OrthographicCamera(-width/2,width/2,frame/2,-frame/2,.1,100);for(const angle of [0,Math.PI/2]){camera.position.set(Math.sin(angle)*30,height/2,Math.cos(angle)*30);camera.lookAt(0,height/2,0);renderer.render(scene,camera);results.push({species,angle,width,height:frame,bottom:-height*.05,png:renderer.domElement.toDataURL('image/png')})}}return results};window.bakeReady=true;
+</script></body></html>

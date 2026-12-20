@@ -1,0 +1,92 @@
+{
+  "version": 1,
+  "targetMB": 40,
+  "bytes": 40047005,
+  "materials": {
+    "ground": [
+      {
+        "id": "forest_floor",
+        "label": "Forest Floor",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_floor/forest_floor_diff_2k.jpg",
+            "bytes": 5452936,
+            "md5": "a93f845fca105e6cabc82853161ff7b6"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_floor/forest_floor_nor_gl_2k.jpg",
+            "bytes": 5367757,
+            "md5": "41e49ec58f74a749e325f59290266e9d"
+          }
+        ],
+        "resolution": 2048
+      }
+    ],
+    "riverbed": [
+      {
+        "id": "dry_river_pebbles",
+        "label": "Dry River Pebbles",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dry_river_pebbles/dry_river_pebbles_diff_2k.jpg",
+            "bytes": 3251744,
+            "md5": "d332b03d55589ccaef9f5e3a5f4c1615"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dry_river_pebbles/dry_river_pebbles_nor_gl_2k.jpg",
+            "bytes": 4113113,
+            "md5": "d4c8a8ce8b37105c5fb42f047b6ad05e"
+          }
+        ],
+        "resolution": 2048
+      }
+    ],
+    "rock": [
+      {
+        "id": "rock_04",
+        "label": "Rock 04",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_04/rock_04_diff_2k.jpg",
+            "bytes": 2980194,
+            "md5": "89573333315e9539188b94e5fdb4908d"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_04/rock_04_nor_gl_2k.jpg",
+            "bytes": 4025772,
+            "md5": "224105d9a4730d1351459286065f2d5b"
+          }
+        ],
+        "resolution": 2048
+      }
+    ],
+    "bark": [
+      {
+        "id": "pine_bark",
+        "label": "Pine Bark",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_diff_2k.jpg",
+            "bytes": 3167561,
+            "md5": "d10980446d36a65a73081cf61bc84992"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_gl_2k.jpg",
+            "bytes": 4637035,
+            "md5": "ee1de039967165665060653a0e12e571"
+          }
+        ],
+        "resolution": 2048
+      }
+    ]
+  },
+  "environments": [
+    {
+      "id": "misty_pines",
+      "label": "Misty Pines",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/misty_pines_2k.hdr",
+      "bytes": 7050893,
+      "md5": "537d41bdb35b92952ee371b7ed7953b2"
+    }
+  ]
+}

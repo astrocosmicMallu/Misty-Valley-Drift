@@ -1,0 +1,9 @@
+{
+  "onlyApprovedMaterialEdit": true,
+  "baselineSourceMatchesAfterUndoingNormalScale": {
+    "src/world/landscape.ts": true,
+    "src/world/birch.ts": true,
+    "src/engine/setup.ts": true,
+    "src/main.ts": true
+  }
+}

@@ -1,0 +1,16 @@
+import {SUN_DIRECTION,LIVE_SUN} from '../engine/solar';
+import * as THREE from 'three/webgpu';
+import { positionWorld, cameraPosition, mix, color, float, vec3, sin, time, uv, vec4, uniform } from 'three/tsl';
+import { rand,center,halfWidth } from './landscape';
+export class Atmosphere{
+ skyLow=uniform(new THREE.Color('#d7dedb'));skyHigh=uniform(new THREE.Color('#7495ac'));mistStrength=1;sky:THREE.Mesh;sun:THREE.Sprite;dust:THREE.InstancedMesh;mist:THREE.InstancedMesh;obj=new THREE.Object3D();
+ constructor(scene:THREE.Scene){
+ const skyMat=new THREE.MeshBasicNodeMaterial({side:THREE.BackSide,depthWrite:false});const dir=positionWorld.sub(cameraPosition).normalize();const t=dir.y.max(0).pow(.6);const sky=mix(this.skyLow,this.skyHigh,t);const sd=LIVE_SUN;const sun=dir.dot(sd).max(0);skyMat.colorNode=sky.add(color('#ffdf9e').mul(sun.pow(14).mul(.24))).add(color('#fff2bd').mul(sun.pow(1600).mul(4)));
+ this.sky=new THREE.Mesh(new THREE.SphereGeometry(580,32,16),skyMat);this.sky.renderOrder=-10;scene.add(this.sky);
+ const c=document.createElement('canvas');c.width=c.height=128;const ctx=c.getContext('2d')!;const gr=ctx.createRadialGradient(64,64,0,64,64,64);gr.addColorStop(0,'rgba(255,241,190,0.42)');gr.addColorStop(.15,'rgba(255,227,154,0.21)');gr.addColorStop(1,'rgba(255,224,170,0)');ctx.fillStyle=gr;ctx.fillRect(0,0,128,128);const tex=new THREE.CanvasTexture(c);this.sun=new THREE.Sprite(new THREE.SpriteNodeMaterial({map:tex,transparent:true,depthWrite:false,blending:THREE.AdditiveBlending}));this.sun.position.copy(SUN_DIRECTION).multiplyScalar(450);this.sun.scale.set(98,98,1);scene.add(this.sun);
+ const dm=new THREE.MeshBasicNodeMaterial({transparent:true,depthWrite:false,side:THREE.DoubleSide,blending:THREE.AdditiveBlending});dm.colorNode=color('#f1dfab');dm.opacityNode=float(.5).mul(float(1).sub(uv().sub(.5).length().mul(2)).max(0));this.dust=new THREE.InstancedMesh(new THREE.PlaneGeometry(.035,.035),dm,160);this.dust.frustumCulled=false;scene.add(this.dust);
+ const mistM=new THREE.MeshBasicNodeMaterial({map:tex,transparent:true,opacity:.075,depthWrite:false,color:0xc2d1d0,side:THREE.DoubleSide});this.mist=new THREE.InstancedMesh(new THREE.PlaneGeometry(22,4),mistM,24);this.mist.frustumCulled=false;scene.add(this.mist);
+ }
+ update(s:number,t:number,camera:THREE.Camera){(this.mist.material as THREE.Material & {opacity:number}).opacity=.075*this.mistStrength;this.sky.position.set(center(s),0,-s);this.sun.position.copy(SUN_DIRECTION).multiplyScalar(450).add(new THREE.Vector3(center(s),0,-s));for(let i=0;i<160;i++){const d=rand(i+2)*150-25;this.obj.position.set(center(s+d)+(rand(i)-.5)*42+Math.sin(t*.13+i)*2,.4+rand(i+6)*9,-s-d+Math.cos(t*.1+i)*2);this.obj.quaternion.copy(camera.quaternion);this.obj.scale.setScalar(.65+rand(i+8)*1.2);this.obj.updateMatrix();this.dust.setMatrixAt(i,this.obj.matrix)}this.dust.instanceMatrix.needsUpdate=true;
+ for(let i=0;i<24;i++){const d=20+rand(i+220)*250;this.obj.position.set(center(s+d)+(i%2?1:-1)*(halfWidth(s+d)+rand(i+111)*4)+Math.sin(t*.04+i)*3,.6+rand(i+44)*1.1,-s-d);this.obj.quaternion.copy(camera.quaternion);this.obj.scale.set(1+rand(i)*1.7,.6+rand(i+19),1);this.obj.updateMatrix();this.mist.setMatrixAt(i,this.obj.matrix)}this.mist.instanceMatrix.needsUpdate=true}
+}

@@ -1,0 +1,10 @@
+import {center,halfWidth,groundY} from '../../src/world/riverProfile';
+import {RiverSoundDetails} from '../../src/audio/riverSoundDetails';
+import {Soundscape} from '../../src/audio/soundscape';
+import {skyWeather} from '../../src/world/skyWeather';
+import {forestWind} from '../../src/world/forestWind';
+const audio=new Soundscape();const detail=new RiverSoundDetails(audio);detail.attach();
+const boat={x:0,s:0,body:{height:.12},velocity:1,roll:.1,bladeLoad:12};
+const start=async()=>{if(!audio.ctx){audio.ctx=new AudioContext();audio.master=audio.ctx.createGain();audio.master.gain.value=0;audio.master.connect(audio.ctx.destination)}await audio.ctx.resume();await detail.start()};
+(document.querySelector('#start') as HTMLButtonElement).onclick=()=>void start();
+(window as any).riverTest={audio,detail,boat,skyWeather,forestWind,start,center,halfWidth,groundY,update(seconds:number,canyon=0){for(let t=0;t<seconds;t+=.1)detail.update(.1,boat as any,canyon,true,skyWeather.coverage.value>.8?.7:0)}};

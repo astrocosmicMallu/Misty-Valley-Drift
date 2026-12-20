@@ -1,0 +1,7 @@
+# Optional nature material libraries
+
+These optional libraries use original **Poly Haven** CC0 textures and HDRIs, including works represented in the user's Internet Archive nature collections. The Archive's download endpoint does not provide the cross-origin permission required by browsers, so the game downloads the individual files from the original publisher's CORS-enabled CDN, `dl.polyhaven.org`. The original publisher's license: https://polyhaven.com/license . The material and HDRI IDs in each small local JSON manifest link to their source pages as `https://polyhaven.com/a/ID`; each file URL, byte count and source-provided MD5 are recorded there.
+
+The separate 40/60/80/100/140/180 MB libraries contain 2K color and OpenGL normal photographs for different selectable ground, riverbed, rock and bark materials, and one to three forest HDRIs. No padding, high-poly preview meshes or unused data are added. Only the currently selected maps and HDRI are decoded for rendering; additional choices remain in the browser cache. The sky background, river, waves and caustics are not replaced. Sizes are decimal MB and reflect complete library files; cached files may reduce the amount transferred on reinstall. There is no claim of a guaranteed visual improvement or performance on all devices.
+
+Related Internet Archive source collections: https://archive.org/details/Nature_assets_textures and https://archive.org/details/nature_assets_HDRIs . Pack selections are redistributable CC0 material; no creator endorsement is implied.

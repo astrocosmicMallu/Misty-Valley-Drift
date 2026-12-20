@@ -1,0 +1,10 @@
+# Workspace reduction (non-runtime cleanup)
+
+Before: 123,343,895 bytes (117.63 MiB); after the cleanup and documentation, approximately 112.74 MB (107.52 MiB), saving about 10.60 MB (10.11 MiB). Measured across `/home/user`, excluding `node_modules`, `dist`, `.cache`, `.npm`, `.local`, `.git`, and `build`, which are not part of persisted workspace snapshots. Figures can change if tests regenerate screenshots or the project is edited.
+
+- Consolidated promotional assets into the existing `release/misty-valley-promo-assets.zip`. Its 512-pixel PNG icon and both screenshots are byte-for-byte unchanged. The original-sized AI-generated icon is stored as lossless WebP; decoded pixels were verified identical. The standalone duplicates were removed, so extract the archive to use them separately.
+- Converted the four user-supplied reference PNGs in `/home/user/uploads/` to lossless WebP. All decoded pixel bytes and dimensions matched the original files exactly, including the previously unassigned N2 image. The original PNG file encodings were removed; `/home/user/uploads/LOSSLESS-REFERENCES.json` records their file hashes and the original pixel hashes. The actual game backgrounds are separate files and were not modified.
+- Removed seven old generated, unreferenced opening/mountain comparison screenshots. Test scripts and runtime features were not removed.
+- Byte-hash comparison confirmed that all 161 non-credit files in `public/` are unchanged. The only changed public file is the plain-text credits document, updated to describe the archive. No shaders, textures, models, audio, graphics settings, gameplay code, local fonts, optional packs, or download paths were changed. No game assets were moved to external downloads.
+
+Checks passed: production build, background screens at six emulated sizes, checkpoint validation and performance numerical equality. No new physical-device FPS or battery benchmark was performed; unchanged runtime files/code are not a substitute for hardware measurement.

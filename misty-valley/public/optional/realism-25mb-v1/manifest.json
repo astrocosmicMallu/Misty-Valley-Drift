@@ -1,0 +1,91 @@
+{
+  "version": 1,
+  "id": "25mb",
+  "resolution": 1024,
+  "totalBytes": 4517352,
+  "textureGpuEstimate": 44739242,
+  "files": [
+    {
+      "name": "ground-color.webp",
+      "key": "ground-color",
+      "bytes": 499900,
+      "sha256": "677c33676dce173894f05a436058913620ad27f2c302bb93ffc556db56fe3cc2",
+      "width": 1024,
+      "height": 1024,
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_diff_2k.jpg"
+    },
+    {
+      "name": "ground-normal.webp",
+      "key": "ground-normal",
+      "bytes": 687364,
+      "sha256": "1b5efbf6b7e76974c824f4e3bcf3044d81b6ad099e0361d80a329f1ad6ed61ff",
+      "width": 1024,
+      "height": 1024,
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_nor_gl_2k.jpg"
+    },
+    {
+      "name": "bark-color.webp",
+      "key": "bark-color",
+      "bytes": 291964,
+      "sha256": "1a504085fa7938f7cb99b600840ee14315532ea9249e695b86da7f0f01c0653e",
+      "width": 1024,
+      "height": 1024,
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_diff_2k.jpg"
+    },
+    {
+      "name": "bark-normal.webp",
+      "key": "bark-normal",
+      "bytes": 578546,
+      "sha256": "db1c8032512e4e42a9e21d7576f2e5a176f0ca933046c140bf2602d678a65761",
+      "width": 1024,
+      "height": 1024,
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_gl_2k.jpg"
+    },
+    {
+      "name": "rock-color.webp",
+      "key": "rock-color",
+      "bytes": 529918,
+      "sha256": "53207294e3769a70d02f1f45bb341ee672e889c584eedfa96adbdf70e821559b",
+      "width": 1024,
+      "height": 1024,
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_04/rock_04_diff_2k.jpg"
+    },
+    {
+      "name": "rock-normal.webp",
+      "key": "rock-normal",
+      "bytes": 571984,
+      "sha256": "e0be248676e93358dfe48dc16be34f4238a6312abfda78bccf35f292c396e931",
+      "width": 1024,
+      "height": 1024,
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_04/rock_04_nor_gl_2k.jpg"
+    },
+    {
+      "name": "riverbed-color.webp",
+      "key": "riverbed-color",
+      "bytes": 445422,
+      "sha256": "79411bab88dcf99978916045373912665b29519a7adf9523070bd70b06475d1d",
+      "width": 1024,
+      "height": 1024,
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/river_small_rocks/river_small_rocks_diff_2k.jpg"
+    },
+    {
+      "name": "riverbed-normal.webp",
+      "key": "riverbed-normal",
+      "bytes": 697630,
+      "sha256": "90ce74dc223454eeee59045ffc30773fcacf547c4cbc9b8def11488f89b307b1",
+      "width": 1024,
+      "height": 1024,
+      "source": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/river_small_rocks/river_small_rocks_nor_gl_2k.jpg"
+    },
+    {
+      "name": "moss.glb",
+      "bytes": 104476,
+      "sha256": "89cf65bc60f6b0bdfee759341cf30e9a923bc13a1e05a1ade1f8424d5aaf5caf"
+    },
+    {
+      "name": "fern.glb",
+      "bytes": 110148,
+      "sha256": "9c1611bbbee1590188d06dfa6e62f9f409a8ea3f3857df91731a88a80d46b6a6"
+    }
+  ]
+}

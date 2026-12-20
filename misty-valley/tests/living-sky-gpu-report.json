@@ -1,0 +1,194 @@
+{
+  "gpu": true,
+  "errors": [],
+  "frames": [
+    {
+      "name": "day-0",
+      "backend": "WEBGPU",
+      "hour": 12,
+      "t": 10,
+      "coverage": 0.45,
+      "offset": [
+        79.73200270155618,
+        25.357973650679348
+      ],
+      "renderMs": 45.09999999962747
+    },
+    {
+      "name": "day-12",
+      "backend": "WEBGPU",
+      "hour": 12,
+      "t": 22,
+      "coverage": 0.45,
+      "offset": [
+        172.21932896086054,
+        56.55018813665617
+      ],
+      "renderMs": 0.900000000372529
+    },
+    {
+      "name": "day-evolved",
+      "backend": "WEBGPU",
+      "hour": 12,
+      "t": 95,
+      "coverage": 0.45,
+      "offset": [
+        172.21932896086054,
+        56.55018813665617
+      ],
+      "renderMs": 2.5
+    },
+    {
+      "name": "day-evolved-2",
+      "backend": "WEBGPU",
+      "hour": 12,
+      "t": 125,
+      "coverage": 0.45,
+      "offset": [
+        172.21932896086054,
+        56.55018813665617
+      ],
+      "renderMs": 0.6000000005587935
+    },
+    {
+      "name": "clear",
+      "backend": "WEBGPU",
+      "hour": 12,
+      "t": 130,
+      "coverage": 0.045,
+      "offset": [
+        214.19031939467237,
+        78.86186636014271
+      ],
+      "renderMs": 4.7999999998137355
+    },
+    {
+      "name": "overcast",
+      "backend": "WEBGPU",
+      "hour": 12,
+      "t": 135,
+      "coverage": 0.94,
+      "offset": [
+        251.8849033559158,
+        99.20856494152164
+      ],
+      "renderMs": 12.100000000558794
+    },
+    {
+      "name": "sunset",
+      "backend": "WEBGPU",
+      "hour": 19.1,
+      "t": 140,
+      "coverage": 0.45,
+      "offset": [
+        298.9990964919716,
+        125.02069242488052
+      ],
+      "renderMs": 7.5
+    },
+    {
+      "name": "aurora-0",
+      "backend": "WEBGPU",
+      "hour": 0,
+      "t": 150,
+      "coverage": 0.045,
+      "offset": [
+        382.8156193542153,
+        171.93984020215765
+      ],
+      "renderMs": 1.5
+    },
+    {
+      "name": "aurora-6",
+      "backend": "WEBGPU",
+      "hour": 0,
+      "t": 156,
+      "coverage": 0.045,
+      "offset": [
+        427.9432385483089,
+        197.7642514102445
+      ],
+      "renderMs": 0.5
+    },
+    {
+      "name": "aurora-18",
+      "backend": "WEBGPU",
+      "hour": 0,
+      "t": 168,
+      "coverage": 0.045,
+      "offset": [
+        517.9219389857589,
+        250.47933940923124
+      ],
+      "renderMs": 0.599999999627471
+    },
+    {
+      "name": "aurora-off",
+      "backend": "WEBGPU",
+      "hour": 0,
+      "t": 168,
+      "coverage": 0.045,
+      "offset": [
+        517.9219389857589,
+        250.47933940923124
+      ],
+      "renderMs": 0.6999999992549419
+    },
+    {
+      "name": "aurora-overcast",
+      "backend": "WEBGPU",
+      "hour": 0,
+      "t": 168,
+      "coverage": 0.94,
+      "offset": [
+        517.9219389857589,
+        250.47933940923124
+      ],
+      "renderMs": 1.300000000745058
+    },
+    {
+      "name": "moon",
+      "backend": "WEBGPU",
+      "hour": 21,
+      "t": 180,
+      "coverage": 0.045,
+      "offset": [
+        629.4465699041466,
+        317.7683100297056
+      ],
+      "renderMs": 8.900000000372529
+    },
+    {
+      "name": "river-day",
+      "backend": "WEBGPU",
+      "hour": 12,
+      "t": 185,
+      "coverage": 0.45,
+      "offset": [
+        666.5219065862781,
+        340.57952434812586
+      ],
+      "renderMs": 42.200000000186265
+    },
+    {
+      "name": "river-night",
+      "backend": "WEBGPU",
+      "hour": 0,
+      "t": 190,
+      "coverage": 0.045,
+      "offset": [
+        707.5895001371388,
+        366.12494929155736
+      ],
+      "renderMs": 42.60000000055879
+    }
+  ],
+  "retiredRequests": [],
+  "continuity": {
+    "maxCoverageStep": 0.0021336550343965532,
+    "min": 0.26562171469084905,
+    "max": 0.7040062734145381,
+    "maxColorStep": 0.010406839235521992,
+    "maxSunStep": 0.006157234454820558
+  }
+}

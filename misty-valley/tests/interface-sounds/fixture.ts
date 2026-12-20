@@ -1,0 +1,5 @@
+import {Soundscape} from '../../src/audio/soundscape';import {installInterfaceSounds} from '../../src/audio/interfaceSounds';import {WeatherThunder} from '../../src/audio/weatherThunder';
+const audio=new Soundscape(),uninstall=installInterfaceSounds(audio);const events:{frequency:number;type:string}[]=[];let active=0;
+function watch(){const ctx=audio.ctx!;if((ctx as any).watched)return;(ctx as any).watched=true;const original=ctx.createOscillator.bind(ctx);ctx.createOscillator=()=>{const osc=original(),start=osc.start.bind(osc),set=osc.frequency.setValueAtTime.bind(osc.frequency);let frequency=0;osc.frequency.setValueAtTime=(value,time)=>{frequency=value;return set(value,time)};osc.start=(when?:number)=>{events.push({frequency,type:osc.type});active++;osc.addEventListener('ended',()=>active--);start(when)};return osc}}
+document.addEventListener('pointerdown',()=>{if(audio.ctx)watch()},false);
+(window as any).uiFixture={audio,events,watch,uninstall,get active(){return active},thunder:new WeatherThunder(audio)};

@@ -1,0 +1,21 @@
+{
+  "changed": [
+    "src/main.ts",
+    "src/engine/riverGodrays.js",
+    "src/world/current.ts",
+    "src/world/caustics.ts",
+    "src/world/water.ts",
+    "src/world/localWater.ts",
+    "src/audio/soundscape.ts",
+    "src/audio/obstacles.ts",
+    "src/ui/hud.ts",
+    "src/game/kayak.ts",
+    "src/game/buoyancy.ts",
+    "src/game/input.ts"
+  ],
+  "added": [
+    "src/game/hullContacts.ts",
+    "src/game/paddler.ts"
+  ],
+  "protected_assets_forest_terrain_daynight_and_original_boat_unchanged": true
+}

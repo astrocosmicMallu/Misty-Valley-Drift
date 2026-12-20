@@ -1,0 +1,89 @@
+{
+  "backends": {
+    "gl": {
+      "cloudTravel": {
+        "meanAbsoluteRGB": 3.6085085227272726,
+        "pixelsChangedOver3": 0.3788600852272727
+      },
+      "cloudDeformationWithFrozenWind": {
+        "meanAbsoluteRGB": 3.7958061079545455,
+        "pixelsChangedOver3": 0.40729048295454545
+      },
+      "auroraSixSeconds": {
+        "meanAbsoluteRGB": 5.819572679924242,
+        "pixelsChangedOver3": 0.5131818181818182
+      },
+      "auroraEighteenSeconds": {
+        "meanAbsoluteRGB": 10.608431581439394,
+        "pixelsChangedOver3": 0.5873579545454546
+      },
+      "auroraActivity": {
+        "meanAbsoluteRGB": 24.047619554924243,
+        "pixelsChangedOver3": 0.6472017045454546
+      },
+      "weatherContrast": {
+        "meanAbsoluteRGB": 16.828308475378787,
+        "pixelsChangedOver3": 0.8291619318181818
+      },
+      "auroraCloudOcclusion": {
+        "clearCyanExcess": 35.11997159090909,
+        "overcastCyanExcess": 7.37548828125,
+        "ratio": 0.21000837834274239
+      }
+    },
+    "gpu": {
+      "cloudTravel": {
+        "meanAbsoluteRGB": 3.626716382575758,
+        "pixelsChangedOver3": 0.3798117897727273
+      },
+      "cloudDeformationWithFrozenWind": {
+        "meanAbsoluteRGB": 3.8102675189393937,
+        "pixelsChangedOver3": 0.408515625
+      },
+      "auroraSixSeconds": {
+        "meanAbsoluteRGB": 5.825874763257576,
+        "pixelsChangedOver3": 0.5131569602272728
+      },
+      "auroraEighteenSeconds": {
+        "meanAbsoluteRGB": 10.619037642045454,
+        "pixelsChangedOver3": 0.5875248579545455
+      },
+      "auroraActivity": {
+        "meanAbsoluteRGB": 24.074154829545453,
+        "pixelsChangedOver3": 0.6471839488636364
+      },
+      "weatherContrast": {
+        "meanAbsoluteRGB": 16.858288352272726,
+        "pixelsChangedOver3": 0.8291690340909091
+      },
+      "auroraCloudOcclusion": {
+        "clearCyanExcess": 35.15557705965909,
+        "overcastCyanExcess": 7.371020951704545,
+        "ratio": 0.2096686093132793
+      }
+    }
+  },
+  "notes": [
+    "Motion captures use an identical camera and frozen celestial time.",
+    "Deformation comparison also has identical wind offsets.",
+    "Render-call timings are CPU submission times, not hardware frame-rate benchmarks."
+  ],
+  "backendParity": {
+    "day-0": {
+      "meanAbsoluteRGB": 0.11635535037878787,
+      "pixelsChangedOver3": 0.00033735795454545455
+    },
+    "aurora-0": {
+      "meanAbsoluteRGB": 0.052663352272727275,
+      "pixelsChangedOver3": 7.457386363636364e-05
+    },
+    "overcast": {
+      "meanAbsoluteRGB": 0.04630563446969697,
+      "pixelsChangedOver3": 0.00024147727272727274
+    },
+    "moon": {
+      "meanAbsoluteRGB": 0.004605823863636364,
+      "pixelsChangedOver3": 0.0
+    }
+  }
+}

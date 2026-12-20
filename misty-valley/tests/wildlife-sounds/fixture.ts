@@ -1,0 +1,11 @@
+import {WildlifeVoices} from '../../src/audio/wildlifeVoices';
+import type {Soundscape} from '../../src/audio/soundscape';
+import type {Wildlife} from '../../src/world/wildlife';
+import type {MoreWildlife} from '../../src/world/moreWildlife';
+const ctx=new AudioContext(),master=ctx.createGain();master.gain.value=0;master.connect(ctx.destination);
+const audio={ctx,master} as Soundscape,voices=new WildlifeVoices(audio);
+const wildlife={active:false,journalSubjects:{deer:{position:{x:3,z:-10},state:'alert'}}} as unknown as Wildlife;
+const more={active:false,journalSubjects:{animals:[{kind:'rabbit',position:{x:-3,z:-8},state:'alert'},{kind:'boar',position:{x:5,z:-12},state:'alert'}],bird:{position:{x:3,z:-12},state:'flight'}}} as unknown as MoreWildlife;
+const state={ctx,master,voices,wildlife,more,step(n=1){for(let i=0;i<n;i++)voices.update(.25,0,0,true,wildlife,more)},stop(){voices.update(.25,0,0,false,wildlife,more)}};
+(window as any).testVoices=state;
+document.querySelector('#start')!.addEventListener('click',()=>void ctx.resume());

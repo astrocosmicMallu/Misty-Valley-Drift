@@ -1,0 +1,21 @@
+{
+  "version": 1,
+  "files": [
+    {
+      "name": "rabbit.glb",
+      "bytes": 914364,
+      "sha256": "dadbbadc98605d672db8f3d18a446af9756debc67f9cb5ab85f1cb9a709bbb85"
+    },
+    {
+      "name": "boar.glb",
+      "bytes": 440372,
+      "sha256": "d9075c53064874c04d0dc397096a3ba200418c37e02a6faec93eccb97f5387aa"
+    },
+    {
+      "name": "raven.glb",
+      "bytes": 485564,
+      "sha256": "ef20e136bba1b507684d75b318073cb92b9261132a6f50688b64278bc336f455"
+    }
+  ],
+  "totalBytes": 1840300
+}

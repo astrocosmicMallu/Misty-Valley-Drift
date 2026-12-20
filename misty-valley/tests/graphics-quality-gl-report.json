@@ -1,0 +1,6 @@
+{
+  "gpu": false,
+  "errors": [],
+  "profiles": [],
+  "failure": "TimeoutError: page.waitForFunction: Timeout 180000ms exceeded."
+}

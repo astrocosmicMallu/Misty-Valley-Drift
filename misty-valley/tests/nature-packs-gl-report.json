@@ -1,0 +1,59 @@
+{
+  "result": {
+    "backend": "WebGLBackend",
+    "results": [
+      {
+        "id": "200mb",
+        "active": "200mb",
+        "ground": 1024,
+        "rock": 1024,
+        "river": 1024,
+        "fern": 54,
+        "boulder": 4,
+        "hdr": true,
+        "skySame": true,
+        "status": "200 MB limit · nature pack active · 7.16 MB pack. Bundled water, sky and trees retained."
+      },
+      {
+        "id": "400mb",
+        "active": "400mb",
+        "ground": 1024,
+        "rock": 2048,
+        "river": 1024,
+        "fern": 54,
+        "boulder": 4,
+        "hdr": true,
+        "skySame": true,
+        "status": "400 MB limit · nature pack active · 12.43 MB pack. Bundled water, sky and trees retained."
+      },
+      {
+        "id": "600mb",
+        "active": "600mb",
+        "ground": 2048,
+        "rock": 2048,
+        "river": 1024,
+        "fern": 54,
+        "boulder": 4,
+        "hdr": true,
+        "skySame": true,
+        "status": "600 MB limit · nature pack active · 16.09 MB pack. Bundled water, sky and trees retained."
+      },
+      {
+        "id": "800mb",
+        "active": "800mb",
+        "ground": 2048,
+        "rock": 2048,
+        "river": 1024,
+        "fern": 54,
+        "boulder": 4,
+        "hdr": true,
+        "skySame": true,
+        "status": "800 MB limit · nature pack active · 21.34 MB pack. Bundled water, sky and trees retained."
+      }
+    ],
+    "overrideRestores": true,
+    "restored": true
+  },
+  "errors": [],
+  "requests": 63
+}

@@ -1,0 +1,253 @@
+{
+  "productionBuild": "PASS; dist removed after validation",
+  "kayakPhysics": "PASS",
+  "bundledAssetsUnchanged": true,
+  "assetFilesVerified": 76,
+  "graphics": {
+    "gl": {
+      "gpu": false,
+      "errors": [],
+      "profiles": [
+        {
+          "tier": "high",
+          "active": false,
+          "photo": false,
+          "distance": 0,
+          "quality": "High",
+          "graphicsChoice": "high",
+          "graphicsTier": "high",
+          "reflectionScale": 0.45,
+          "pixelRatio": 1,
+          "calls": 99,
+          "geometries": 67,
+          "textures": 69,
+          "callDelta": 23,
+          "shadow": 1024,
+          "moonShadow": 1024,
+          "forest": 620,
+          "pref": "high",
+          "geometry": 67
+        },
+        {
+          "tier": "low",
+          "active": false,
+          "photo": false,
+          "distance": 0,
+          "quality": "Low",
+          "graphicsChoice": "low",
+          "graphicsTier": "low",
+          "reflectionScale": 0.25,
+          "pixelRatio": 0.8,
+          "calls": 113,
+          "geometries": 67,
+          "textures": 69,
+          "callDelta": 7,
+          "shadow": 512,
+          "moonShadow": 512,
+          "forest": 360,
+          "pref": "low",
+          "geometry": 67
+        },
+        {
+          "tier": "balanced",
+          "active": false,
+          "photo": false,
+          "distance": 0,
+          "quality": "Balanced",
+          "graphicsChoice": "balanced",
+          "graphicsTier": "balanced",
+          "reflectionScale": 0.45,
+          "pixelRatio": 1,
+          "calls": 133,
+          "geometries": 67,
+          "textures": 69,
+          "callDelta": 10,
+          "shadow": 1024,
+          "moonShadow": 1024,
+          "forest": 360,
+          "pref": "balanced",
+          "geometry": 67
+        },
+        {
+          "tier": "high",
+          "active": false,
+          "photo": false,
+          "distance": 0,
+          "quality": "High",
+          "graphicsChoice": "high",
+          "graphicsTier": "high",
+          "reflectionScale": 0.45,
+          "pixelRatio": 1,
+          "calls": 179,
+          "geometries": 67,
+          "textures": 69,
+          "callDelta": 23,
+          "shadow": 1024,
+          "moonShadow": 1024,
+          "forest": 620,
+          "pref": "high",
+          "geometry": 67
+        }
+      ],
+      "auto": {
+        "changes": [
+          "balanced",
+          "low",
+          "balanced",
+          "high"
+        ],
+        "slow": "low",
+        "recovered": "high",
+        "mobileMax": "balanced"
+      },
+      "restored": {
+        "active": false,
+        "photo": false,
+        "distance": 0,
+        "quality": "Balanced",
+        "graphicsChoice": "balanced",
+        "graphicsTier": "balanced",
+        "reflectionScale": 0.45,
+        "pixelRatio": 1,
+        "calls": 179,
+        "geometries": 67,
+        "textures": 69,
+        "stored": "balanced"
+      }
+    },
+    "gpu": {
+      "gpu": true,
+      "errors": [],
+      "profiles": [
+        {
+          "tier": "high",
+          "active": false,
+          "photo": false,
+          "distance": 0,
+          "quality": "High",
+          "graphicsChoice": "high",
+          "graphicsTier": "high",
+          "reflectionScale": 0.45,
+          "pixelRatio": 1,
+          "calls": 99,
+          "geometries": 67,
+          "textures": 69,
+          "callDelta": 23,
+          "shadow": 1024,
+          "moonShadow": 1024,
+          "forest": 620,
+          "pref": "high",
+          "geometry": 67
+        },
+        {
+          "tier": "low",
+          "active": false,
+          "photo": false,
+          "distance": 0,
+          "quality": "Low",
+          "graphicsChoice": "low",
+          "graphicsTier": "low",
+          "reflectionScale": 0.25,
+          "pixelRatio": 0.8,
+          "calls": 113,
+          "geometries": 67,
+          "textures": 69,
+          "callDelta": 7,
+          "shadow": 512,
+          "moonShadow": 512,
+          "forest": 360,
+          "pref": "low",
+          "geometry": 67
+        },
+        {
+          "tier": "balanced",
+          "active": false,
+          "photo": false,
+          "distance": 0,
+          "quality": "Balanced",
+          "graphicsChoice": "balanced",
+          "graphicsTier": "balanced",
+          "reflectionScale": 0.45,
+          "pixelRatio": 1,
+          "calls": 133,
+          "geometries": 67,
+          "textures": 69,
+          "callDelta": 10,
+          "shadow": 1024,
+          "moonShadow": 1024,
+          "forest": 360,
+          "pref": "balanced",
+          "geometry": 67
+        },
+        {
+          "tier": "high",
+          "active": false,
+          "photo": false,
+          "distance": 0,
+          "quality": "High",
+          "graphicsChoice": "high",
+          "graphicsTier": "high",
+          "reflectionScale": 0.45,
+          "pixelRatio": 1,
+          "calls": 179,
+          "geometries": 67,
+          "textures": 69,
+          "callDelta": 23,
+          "shadow": 1024,
+          "moonShadow": 1024,
+          "forest": 620,
+          "pref": "high",
+          "geometry": 67
+        }
+      ],
+      "auto": {
+        "changes": [
+          "balanced",
+          "low",
+          "balanced",
+          "high"
+        ],
+        "slow": "low",
+        "recovered": "high",
+        "mobileMax": "balanced"
+      },
+      "restored": {
+        "active": false,
+        "photo": false,
+        "distance": 0,
+        "quality": "Balanced",
+        "graphicsChoice": "balanced",
+        "graphicsTier": "balanced",
+        "reflectionScale": 0.45,
+        "pixelRatio": 1,
+        "calls": 179,
+        "geometries": 67,
+        "textures": 69,
+        "stored": "balanced"
+      }
+    }
+  },
+  "compactUI": {
+    "errors": [],
+    "checks": [
+      "Existing actions preserved once; drawer and Escape work",
+      "Ten explicit previews persist across sky updates",
+      "Return restores date/hour/pause/weather",
+      "Hints fade after five seconds; cloud motion advances and is adjustable",
+      "Top controls fit 320px",
+      "Top controls fit 390px",
+      "Top controls fit 800px",
+      "Top controls fit 1280px"
+    ],
+    "clouds": {
+      "distance": 565.33107515958,
+      "clockDelta": 60,
+      "rate": 6
+    }
+  },
+  "notes": [
+    "Full software-browser reload timed out; persisted choice checked with startup preference reader instead.",
+    "No hardware FPS benchmark or guaranteed performance multiplier.",
+    "Legacy quality-toggle tests updated to use selector; syntax checked, not fully rerun."
+  ]
+}

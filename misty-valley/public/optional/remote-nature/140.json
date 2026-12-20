@@ -1,0 +1,276 @@
+{
+  "version": 1,
+  "targetMB": 140,
+  "bytes": 140007158,
+  "materials": {
+    "ground": [
+      {
+        "id": "forest_floor",
+        "label": "Forest Floor",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_floor/forest_floor_diff_2k.jpg",
+            "bytes": 5452936,
+            "md5": "a93f845fca105e6cabc82853161ff7b6"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_floor/forest_floor_nor_gl_2k.jpg",
+            "bytes": 5367757,
+            "md5": "41e49ec58f74a749e325f59290266e9d"
+          }
+        ],
+        "resolution": 2048
+      },
+      {
+        "id": "forest_leaves_02",
+        "label": "Forest Leaves 02",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_leaves_02/forest_leaves_02_diffuse_2k.jpg",
+            "bytes": 1668009,
+            "md5": "b7837ba1c51fb0e11af36d6b4e225c20"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_leaves_02/forest_leaves_02_nor_gl_2k.jpg",
+            "bytes": 2323898,
+            "md5": "f974000a2ddc7dcd22bc84c37aa5d7ce"
+          }
+        ],
+        "resolution": 2048
+      },
+      {
+        "id": "brown_mud_leaves_01",
+        "label": "Brown Mud Leaves 01",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_leaves_01/brown_mud_leaves_01_diff_2k.jpg",
+            "bytes": 4539452,
+            "md5": "e8b45aee8e00a253eb3a2b08cea89776"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/brown_mud_leaves_01/brown_mud_leaves_01_nor_gl_2k.jpg",
+            "bytes": 5688696,
+            "md5": "eb2c704d2889e1e5a53148dc6a2ebdf4"
+          }
+        ],
+        "resolution": 2048
+      },
+      {
+        "id": "forest_ground_04",
+        "label": "Forest Ground 04",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_diff_2k.jpg",
+            "bytes": 4529321,
+            "md5": "f6ce9c8af4316c2627a4b3fbab8ad944"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_04/forest_ground_04_nor_gl_2k.jpg",
+            "bytes": 5288849,
+            "md5": "5fa9256955e7bfa40a0269b4965ce646"
+          }
+        ],
+        "resolution": 2048
+      },
+      {
+        "id": "forest_ground_05",
+        "label": "Forest Ground 05",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_05/forest_ground_05_diff_2k.jpg",
+            "bytes": 2760081,
+            "md5": "ecdf24a0fae46cf53010fdde41086a98"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_05/forest_ground_05_nor_gl_2k.jpg",
+            "bytes": 4830561,
+            "md5": "2785228c8cc88a8ea518506db16a0ac0"
+          }
+        ],
+        "resolution": 2048
+      },
+      {
+        "id": "forest_ground_06",
+        "label": "Forest Ground 06",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_06/forest_ground_06_diff_2k.jpg",
+            "bytes": 3375916,
+            "md5": "6891c030533e7af2abd81cb9aecb1eb9"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_ground_06/forest_ground_06_nor_gl_2k.jpg",
+            "bytes": 5786341,
+            "md5": "fe2db5a165f671b893bb583667462670"
+          }
+        ],
+        "resolution": 2048
+      },
+      {
+        "id": "forest_leaves_03",
+        "label": "Forest Leaves 03",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_leaves_03/forest_leaves_03_diff_2k.jpg",
+            "bytes": 3404048,
+            "md5": "61ef4565d2801ab0b8bab48ae4cca022"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/forest_leaves_03/forest_leaves_03_nor_gl_2k.jpg",
+            "bytes": 5277984,
+            "md5": "61d078ce8d908ca9874e5185a3c938c7"
+          }
+        ],
+        "resolution": 2048
+      },
+      {
+        "id": "leafy_grass",
+        "label": "Leafy Grass",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_diff_2k.jpg",
+            "bytes": 4766204,
+            "md5": "8014f4dace676a62ed71b3dd76119dae"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leafy_grass/leafy_grass_nor_gl_2k.jpg",
+            "bytes": 6047262,
+            "md5": "ea5e91abe01dc5e5d7028c68c3bc9194"
+          }
+        ],
+        "resolution": 2048
+      },
+      {
+        "id": "leaf_scattered_gravel",
+        "label": "Leaf Scattered Gravel",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leaf_scattered_gravel/leaf_scattered_gravel_diff_2k.jpg",
+            "bytes": 3713229,
+            "md5": "150a6fd72584527884fd7ec0e392bdf4"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/leaf_scattered_gravel/leaf_scattered_gravel_nor_gl_2k.jpg",
+            "bytes": 5327258,
+            "md5": "2c17712e09f90b302546f8a0c34130da"
+          }
+        ],
+        "resolution": 2048
+      },
+      {
+        "id": "dry_decay_leaves",
+        "label": "Dry Decay Leaves",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dry_decay_leaves/dry_decay_leaves_diff_2k.jpg",
+            "bytes": 2856071,
+            "md5": "922abbf4d0910b1557e13695306c3f7d"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dry_decay_leaves/dry_decay_leaves_nor_gl_2k.jpg",
+            "bytes": 3920921,
+            "md5": "d738a242d0b12ba5da47d705622b585b"
+          }
+        ],
+        "resolution": 2048
+      },
+      {
+        "id": "dirt_floor",
+        "label": "Dirt Floor",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dirt_floor/dirt_floor_diff_2k.jpg",
+            "bytes": 3944426,
+            "md5": "dace6e0d469e7b99f0794b941f06bab8"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dirt_floor/dirt_floor_nor_gl_2k.jpg",
+            "bytes": 4977831,
+            "md5": "f47bd35ce5a09771aba4ce85e22d5e36"
+          }
+        ],
+        "resolution": 2048
+      }
+    ],
+    "riverbed": [
+      {
+        "id": "dry_river_pebbles",
+        "label": "Dry River Pebbles",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dry_river_pebbles/dry_river_pebbles_diff_2k.jpg",
+            "bytes": 3251744,
+            "md5": "d332b03d55589ccaef9f5e3a5f4c1615"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/dry_river_pebbles/dry_river_pebbles_nor_gl_2k.jpg",
+            "bytes": 4113113,
+            "md5": "d4c8a8ce8b37105c5fb42f047b6ad05e"
+          }
+        ],
+        "resolution": 2048
+      }
+    ],
+    "rock": [
+      {
+        "id": "rock_04",
+        "label": "Rock 04",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_04/rock_04_diff_2k.jpg",
+            "bytes": 2980194,
+            "md5": "89573333315e9539188b94e5fdb4908d"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/rock_04/rock_04_nor_gl_2k.jpg",
+            "bytes": 4025772,
+            "md5": "224105d9a4730d1351459286065f2d5b"
+          }
+        ],
+        "resolution": 2048
+      }
+    ],
+    "bark": [
+      {
+        "id": "pine_bark",
+        "label": "Pine Bark",
+        "maps": [
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_diff_2k.jpg",
+            "bytes": 3167561,
+            "md5": "d10980446d36a65a73081cf61bc84992"
+          },
+          {
+            "url": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/pine_bark/pine_bark_nor_gl_2k.jpg",
+            "bytes": 4637035,
+            "md5": "ee1de039967165665060653a0e12e571"
+          }
+        ],
+        "resolution": 2048
+      }
+    ]
+  },
+  "environments": [
+    {
+      "id": "misty_pines",
+      "label": "Misty Pines",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/misty_pines_2k.hdr",
+      "bytes": 7050893,
+      "md5": "537d41bdb35b92952ee371b7ed7953b2"
+    },
+    {
+      "id": "forest_grove",
+      "label": "Forest Grove",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/forest_grove_2k.hdr",
+      "bytes": 7632285,
+      "md5": "2720267c902baed37a1bbb6decdf6dea"
+    },
+    {
+      "id": "sunset_forest",
+      "label": "Sunset Forest",
+      "url": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/sunset_forest_2k.hdr",
+      "bytes": 7301510,
+      "md5": "e64eb5db0b0ed8b6cb63ac1025f31af6"
+    }
+  ]
+}

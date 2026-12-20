@@ -1,0 +1,162 @@
+[
+  {
+    "mobile": false,
+    "elapsed": 1151.5,
+    "stats": [
+      {
+        "name": "Alpine eroded massif 1",
+        "vertices": 94301,
+        "triangles": 187200,
+        "finite": true,
+        "forest": 25684,
+        "snow": 807,
+        "minSlope": 0.1690194457769394,
+        "irregular": 337352.03587096184,
+        "bounds": [
+          [
+            -1700,
+            -40.24091339111328,
+            -750
+          ],
+          [
+            1700,
+            624.5869750976562,
+            750
+          ]
+        ],
+        "trees": [
+          2400
+        ],
+        "clouds": 2
+      },
+      {
+        "name": "Alpine eroded massif 2",
+        "vertices": 32421,
+        "triangles": 64000,
+        "finite": true,
+        "forest": 11977,
+        "snow": 442,
+        "minSlope": 0.19991882145404816,
+        "irregular": 341237.2034045905,
+        "bounds": [
+          [
+            -2800,
+            -30.167177200317383,
+            -1200
+          ],
+          [
+            2800,
+            971.1910400390625,
+            1200
+          ]
+        ],
+        "trees": [],
+        "clouds": 2
+      },
+      {
+        "name": "Alpine eroded massif 3",
+        "vertices": 12545,
+        "triangles": 24576,
+        "finite": true,
+        "forest": 4565,
+        "snow": 157,
+        "minSlope": 0.16165389120578766,
+        "irregular": 405035.56011508405,
+        "bounds": [
+          [
+            -4400,
+            -30,
+            -1650
+          ],
+          [
+            4400,
+            1516.9912109375,
+            1650
+          ]
+        ],
+        "trees": [],
+        "clouds": 2
+      }
+    ]
+  },
+  {
+    "mobile": true,
+    "elapsed": 608.1000000014901,
+    "stats": [
+      {
+        "name": "Alpine eroded massif 1",
+        "vertices": 34117,
+        "triangles": 67392,
+        "finite": true,
+        "forest": 9838,
+        "snow": 309,
+        "minSlope": 0.1850234717130661,
+        "irregular": 185067.88074284792,
+        "bounds": [
+          [
+            -1700,
+            -37.02794647216797,
+            -750
+          ],
+          [
+            1700,
+            623.4570922851562,
+            750
+          ]
+        ],
+        "trees": [
+          1000
+        ],
+        "clouds": 2
+      },
+      {
+        "name": "Alpine eroded massif 2",
+        "vertices": 11773,
+        "triangles": 23040,
+        "finite": true,
+        "forest": 4574,
+        "snow": 175,
+        "minSlope": 0.24361705780029297,
+        "irregular": 193148.104147166,
+        "bounds": [
+          [
+            -2800,
+            -30,
+            -1200
+          ],
+          [
+            2800,
+            954.1700439453125,
+            1200
+          ]
+        ],
+        "trees": [],
+        "clouds": 2
+      },
+      {
+        "name": "Alpine eroded massif 3",
+        "vertices": 4524,
+        "triangles": 8740,
+        "finite": true,
+        "forest": 1750,
+        "snow": 74,
+        "minSlope": 0.198304682970047,
+        "irregular": 218909.16918632388,
+        "bounds": [
+          [
+            -4400,
+            -30,
+            -1650
+          ],
+          [
+            4400,
+            1429.0181884765625,
+            1650
+          ]
+        ],
+        "trees": [],
+        "clouds": 2
+      }
+    ]
+  }
+]

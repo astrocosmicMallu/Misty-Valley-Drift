@@ -1,0 +1,2902 @@
+{
+  "river-realism-gl-report.json": {
+    "gpu": false,
+    "errors": [],
+    "frames": [
+      {
+        "name": "clear-river",
+        "backend": "WEBGL2 FALLBACK",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 147,
+          "programsSize": 1628379,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 358,
+          "uniformBuffersSize": 131776,
+          "total": 223038926
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 6,
+            "states": [
+              "flee",
+              "glide",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "forage",
+              "forage"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "forage",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "forage"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 135,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "backwater",
+        "backend": "WEBGL2 FALLBACK",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 147,
+          "programsSize": 1628379,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 358,
+          "uniformBuffersSize": 131776,
+          "total": 223038926
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          3.8691710493570763,
+          3.532934868718545,
+          3.0316417390324233
+        ],
+        "calls": 181,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "fast-riffle",
+        "backend": "WEBGL2 FALLBACK",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 147,
+          "programsSize": 1628379,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 358,
+          "uniformBuffersSize": 131776,
+          "total": 223038926
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.150676030894546,
+          3.7899766878329926,
+          3.2522115305686117
+        ],
+        "calls": 227,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "underwater-garden",
+        "backend": "WEBGL2 FALLBACK",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 147,
+          "programsSize": 1628379,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 358,
+          "uniformBuffersSize": 131776,
+          "total": 223038926
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 273,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "roots",
+        "backend": "WEBGL2 FALLBACK",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 147,
+          "programsSize": 1628379,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 358,
+          "uniformBuffersSize": 131776,
+          "total": 223038926
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 319,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "dipper",
+        "backend": "WEBGL2 FALLBACK",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 147,
+          "programsSize": 1628379,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 358,
+          "uniformBuffersSize": 131776,
+          "total": 223038926
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "drink",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 365,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "squirrel",
+        "backend": "WEBGL2 FALLBACK",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 147,
+          "programsSize": 1628379,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 358,
+          "uniformBuffersSize": 131776,
+          "total": 223038926
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "drink",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 1,
+            "states": [
+              "drink"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 411,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "strider",
+        "backend": "WEBGL2 FALLBACK",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 147,
+          "programsSize": 1628379,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 358,
+          "uniformBuffersSize": 131776,
+          "total": 223038926
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "glide",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "drink",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 1,
+            "states": [
+              "drink"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 457,
+        "trees": [
+          360,
+          240
+        ]
+      }
+    ],
+    "retiredRequests": [],
+    "numerics": {
+      "inward": -5.030451832865879e-09,
+      "inside": 0,
+      "summer": {
+        "visits": 0,
+        "disturbances": 0,
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 6,
+            "states": [
+              "rest",
+              "rest",
+              "glide",
+              "rest",
+              "glide",
+              "rest",
+              "glide",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "rest",
+              "forage"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 0,
+            "states": [
+              "absent",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "nativeSpecies": [
+          "Gerridae growth form",
+          "Lithobates sylvaticus growth form",
+          "Gammarus growth form",
+          "Cinclus mexicanus",
+          "Tamiasciurus hudsonicus",
+          "Nymphalis antiopa"
+        ]
+      },
+      "winter": {
+        "visits": 0,
+        "disturbances": 2,
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 0,
+            "states": [
+              "flee",
+              "glide",
+              "rest",
+              "rest",
+              "glide",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 0,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "forage",
+              "forage"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "forage",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "forage"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 0,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "nativeSpecies": [
+          "Gerridae growth form",
+          "Lithobates sylvaticus growth form",
+          "Gammarus growth form",
+          "Cinclus mexicanus",
+          "Tamiasciurus hudsonicus",
+          "Nymphalis antiopa"
+        ]
+      },
+      "striderPresent": true,
+      "fleeing": true,
+      "moved": 0.2135065159824665,
+      "birdFlee": true,
+      "fishSafe": true,
+      "sediment": 0.307708359186112,
+      "minimumDamping": 0.28517647058823536,
+      "frozenCount": 41,
+      "frozenFinite": true,
+      "plantFlow": [
+        [
+          0.0056936428882181644,
+          -0.23553918302059174
+        ],
+        [
+          0.10340927541255951,
+          -0.7948877215385437
+        ],
+        [
+          0.07234092801809311,
+          -0.6339958906173706
+        ],
+        [
+          0.16325676441192627,
+          -0.6073364019393921
+        ],
+        [
+          0.038550108671188354,
+          -0.3157147467136383
+        ],
+        [
+          0.19666104018688202,
+          -0.6966115236282349
+        ],
+        [
+          0.0846312940120697,
+          -0.531801164150238
+        ],
+        [
+          0.10261646658182144,
+          -0.8432365655899048
+        ],
+        [
+          -0.0152609683573246,
+          -0.45674094557762146
+        ],
+        [
+          -0.020541192963719368,
+          -0.47268038988113403
+        ]
+      ]
+    }
+  },
+  "river-realism-gpu-report.json": {
+    "gpu": true,
+    "errors": [],
+    "frames": [
+      {
+        "name": "clear-river",
+        "backend": "WEBGPU",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 143,
+          "programsSize": 1390675,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 297,
+          "uniformBuffersSize": 83664,
+          "total": 222753110
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 5,
+            "states": [
+              "flee",
+              "glide",
+              "glide",
+              "glide",
+              "glide",
+              "rest",
+              "rest",
+              "glide"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "rest",
+              "forage"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 135,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "backwater",
+        "backend": "WEBGPU",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 143,
+          "programsSize": 1390675,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 297,
+          "uniformBuffersSize": 83664,
+          "total": 222753110
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          3.8691710493570763,
+          3.532934868718545,
+          3.0316417390324233
+        ],
+        "calls": 181,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "fast-riffle",
+        "backend": "WEBGPU",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 143,
+          "programsSize": 1390675,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 297,
+          "uniformBuffersSize": 83664,
+          "total": 222753110
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.150676030894546,
+          3.7899766878329926,
+          3.2522115305686117
+        ],
+        "calls": 227,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "underwater-garden",
+        "backend": "WEBGPU",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 143,
+          "programsSize": 1390675,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 297,
+          "uniformBuffersSize": 83664,
+          "total": 222753110
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 273,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "roots",
+        "backend": "WEBGPU",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 143,
+          "programsSize": 1390675,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 297,
+          "uniformBuffersSize": 83664,
+          "total": 222753110
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 319,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "dipper",
+        "backend": "WEBGPU",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 143,
+          "programsSize": 1390675,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 297,
+          "uniformBuffersSize": 83664,
+          "total": 222753110
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "drink",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 365,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "squirrel",
+        "backend": "WEBGPU",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 143,
+          "programsSize": 1390675,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 297,
+          "uniformBuffersSize": 83664,
+          "total": 222753110
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "drink",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 1,
+            "states": [
+              "drink"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 411,
+        "trees": [
+          360,
+          240
+        ]
+      },
+      {
+        "name": "strider",
+        "backend": "WEBGPU",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 143,
+          "programsSize": 1390675,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 297,
+          "uniformBuffersSize": 83664,
+          "total": 222753110
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 7,
+            "states": [
+              "glide",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "drink",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 1,
+            "states": [
+              "drink"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 457,
+        "trees": [
+          360,
+          240
+        ]
+      }
+    ],
+    "retiredRequests": [],
+    "numerics": {
+      "inward": -5.030451832865879e-09,
+      "inside": 0,
+      "summer": {
+        "visits": 0,
+        "disturbances": 0,
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 6,
+            "states": [
+              "rest",
+              "glide",
+              "glide",
+              "glide",
+              "glide",
+              "glide",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "rest",
+              "forage"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "forage",
+              "forage",
+              "forage",
+              "forage",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 0,
+            "states": [
+              "absent",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "nativeSpecies": [
+          "Gerridae growth form",
+          "Lithobates sylvaticus growth form",
+          "Gammarus growth form",
+          "Cinclus mexicanus",
+          "Tamiasciurus hudsonicus",
+          "Nymphalis antiopa"
+        ]
+      },
+      "winter": {
+        "visits": 0,
+        "disturbances": 2,
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 0,
+            "states": [
+              "flee",
+              "glide",
+              "glide",
+              "glide",
+              "glide",
+              "rest",
+              "rest",
+              "glide"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 0,
+            "states": [
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "rest",
+              "forage"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 0,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "nativeSpecies": [
+          "Gerridae growth form",
+          "Lithobates sylvaticus growth form",
+          "Gammarus growth form",
+          "Cinclus mexicanus",
+          "Tamiasciurus hudsonicus",
+          "Nymphalis antiopa"
+        ]
+      },
+      "striderPresent": true,
+      "fleeing": true,
+      "moved": 0.2135061405138596,
+      "birdFlee": true,
+      "fishSafe": true,
+      "sediment": 0.307708359186112,
+      "minimumDamping": 0.28517647058823536,
+      "frozenCount": 41,
+      "frozenFinite": true,
+      "plantFlow": [
+        [
+          0.0056936428882181644,
+          -0.23553918302059174
+        ],
+        [
+          0.10340927541255951,
+          -0.7948877215385437
+        ],
+        [
+          0.07234092801809311,
+          -0.6339958906173706
+        ],
+        [
+          0.16325676441192627,
+          -0.6073364019393921
+        ],
+        [
+          0.038550108671188354,
+          -0.3157147467136383
+        ],
+        [
+          0.19666104018688202,
+          -0.6966115236282349
+        ],
+        [
+          0.0846312940120697,
+          -0.531801164150238
+        ],
+        [
+          0.10261646658182144,
+          -0.8432365655899048
+        ],
+        [
+          -0.0152609683573246,
+          -0.45674094557762146
+        ],
+        [
+          -0.020541192963719368,
+          -0.47268038988113403
+        ]
+      ]
+    }
+  },
+  "river-pipeline-gpu-report.json": {
+    "gpu": true,
+    "errors": [],
+    "frames": [
+      {
+        "name": "clear-river",
+        "backend": "WEBGPU",
+        "memory": {
+          "attributes": 273,
+          "attributesSize": 15993392,
+          "geometries": 67,
+          "indexAttributes": 49,
+          "indexAttributesSize": 1532058,
+          "indirectStorageAttributes": 0,
+          "indirectStorageAttributesSize": 0,
+          "programs": 143,
+          "programsSize": 1390675,
+          "readbackBuffers": 0,
+          "readbackBuffersSize": 0,
+          "renderTargets": 22,
+          "storageAttributes": 0,
+          "storageAttributesSize": 0,
+          "textures": 69,
+          "texturesSize": 203753321,
+          "uniformBuffers": 297,
+          "uniformBuffersSize": 83664,
+          "total": 222753110
+        },
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 6,
+            "states": [
+              "flee",
+              "glide",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "forage"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "forage"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "solar": [
+          4.096831719716358,
+          3.7408115198895486,
+          3.2100224779020543
+        ],
+        "calls": 113,
+        "trees": [
+          360,
+          240
+        ]
+      }
+    ],
+    "retiredRequests": [],
+    "numerics": {
+      "inward": -5.030451832865879e-09,
+      "inside": 0,
+      "summer": {
+        "visits": 0,
+        "disturbances": 0,
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 6,
+            "states": [
+              "rest",
+              "rest",
+              "glide",
+              "rest",
+              "glide",
+              "rest",
+              "glide",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 14,
+            "states": [
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "rest"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 0,
+            "states": [
+              "absent",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 3,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "nativeSpecies": [
+          "Gerridae growth form",
+          "Lithobates sylvaticus growth form",
+          "Gammarus growth form",
+          "Cinclus mexicanus",
+          "Tamiasciurus hudsonicus",
+          "Nymphalis antiopa"
+        ]
+      },
+      "winter": {
+        "visits": 0,
+        "disturbances": 2,
+        "counts": {
+          "strider": {
+            "budget": 8,
+            "visible": 0,
+            "states": [
+              "flee",
+              "glide",
+              "rest",
+              "rest",
+              "glide",
+              "rest",
+              "rest",
+              "rest"
+            ]
+          },
+          "tadpole": {
+            "budget": 14,
+            "visible": 0,
+            "states": [
+              "rest",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "forage"
+            ]
+          },
+          "amphipod": {
+            "budget": 20,
+            "visible": 20,
+            "states": [
+              "rest",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "forage",
+              "forage",
+              "rest",
+              "forage",
+              "rest",
+              "rest",
+              "forage",
+              "rest",
+              "forage"
+            ]
+          },
+          "dipper": {
+            "budget": 2,
+            "visible": 1,
+            "states": [
+              "depart",
+              "absent"
+            ]
+          },
+          "squirrel": {
+            "budget": 1,
+            "visible": 0,
+            "states": [
+              "absent"
+            ]
+          },
+          "butterfly": {
+            "budget": 3,
+            "visible": 0,
+            "states": [
+              "rest",
+              "rest",
+              "rest"
+            ]
+          }
+        },
+        "nativeSpecies": [
+          "Gerridae growth form",
+          "Lithobates sylvaticus growth form",
+          "Gammarus growth form",
+          "Cinclus mexicanus",
+          "Tamiasciurus hudsonicus",
+          "Nymphalis antiopa"
+        ]
+      },
+      "striderPresent": true,
+      "fleeing": true,
+      "moved": 0.2135032632695272,
+      "birdFlee": true,
+      "fishSafe": true,
+      "sediment": 0.307708359186112,
+      "minimumDamping": 0.28517647058823536,
+      "frozenCount": 41,
+      "frozenFinite": true,
+      "plantFlow": [
+        [
+          0.0056936428882181644,
+          -0.23553918302059174
+        ],
+        [
+          0.10340927541255951,
+          -0.7948877215385437
+        ],
+        [
+          0.07234092801809311,
+          -0.6339958906173706
+        ],
+        [
+          0.16325676441192627,
+          -0.6073364019393921
+        ],
+        [
+          0.038550108671188354,
+          -0.3157147467136383
+        ],
+        [
+          0.19666104018688202,
+          -0.6966115236282349
+        ],
+        [
+          0.0846312940120697,
+          -0.531801164150238
+        ],
+        [
+          0.10261646658182144,
+          -0.8432365655899048
+        ],
+        [
+          -0.0152609683573246,
+          -0.45674094557762146
+        ],
+        [
+          -0.020541192963719368,
+          -0.47268038988113403
+        ]
+      ]
+    }
+  },
+  "fish-report.json": {
+    "counts": [
+      8,
+      28
+    ],
+    "hold": true,
+    "escape": true,
+    "safe": true,
+    "splash": true,
+    "frozenCount": 36,
+    "hasRealTriangles": true,
+    "stableAllocations": true,
+    "recycles": 2124,
+    "errors": [],
+    "notes": "Behaviour and GPU-allocation checks, not a biological population survey or real-hardware performance benchmark."
+  },
+  "river-realism-integrity.json": {
+    "modified": [
+      "src/main.ts",
+      "src/engine/traceSnapshot.ts",
+      "src/world/landscape.ts",
+      "src/world/tactileWater.ts",
+      "src/world/current.ts",
+      "src/world/aquaticLife.ts",
+      "src/world/caustics.ts",
+      "src/world/flowCues.ts",
+      "src/world/water.ts",
+      "src/world/riverbed.ts",
+      "src/world/fish.ts",
+      "src/world/calmWater.ts"
+    ],
+    "added": [
+      "src/world/ecologyGeometry.ts",
+      "src/world/riverEcology.ts",
+      "src/world/riverLighting.ts",
+      "src/world/bankRoots.ts"
+    ],
+    "deleted": [],
+    "unchangedOriginals": 115,
+    "publicAssetsUnchanged": true,
+    "kayakMechanicsUnchanged": true,
+    "atmosphereAndLightingControlsUnchanged": true,
+    "finalHashes": {
+      "src/main.ts": "6eb0041b4a37951577d393bf7042b7ffa8d14b93c17c3d5826d0fe60d25a0d57",
+      "src/engine/traceSnapshot.ts": "db6114e659a7bce773cb467bc061dc4b17e49871ddd02f41a8b4352c2d9073d8",
+      "src/world/landscape.ts": "b7f2dd7bb557c473f2aa33e2735ec5ca8d6c3ffb8f7eed0e481c5210c622a251",
+      "src/world/tactileWater.ts": "dd74a3f2ae72b264b95e9c760d94cd32bca262c5229beba2ffec0b3e8d50b8e7",
+      "src/world/current.ts": "93499b5e9dee08c75498d42292a0d4853ee6377444ffa558ca247ffd8cfefe84",
+      "src/world/aquaticLife.ts": "900c503fb136955c17ad89d73b1a2526094140adfa15594e94dfbb575241a8eb",
+      "src/world/caustics.ts": "d2b17a16e7b52fdc13ba873da36f898bf729b458acb53c259dd1a2896bb8ad0d",
+      "src/world/flowCues.ts": "85fefbfee5d659540971dd222198f118c50a14a6d3475217f317589d42ed07e4",
+      "src/world/water.ts": "8dfb19c057c67ceaeba96a0f9a7a1a1cec3c2a730cece5490c83a86500da1a1f",
+      "src/world/riverbed.ts": "6dbe839c74995568dd85b6de6a0afca6648d14dc59a302a656362ed2ad920614",
+      "src/world/fish.ts": "b3e3401a5e10b662cfca222dc8a4541cc7f2d22a88807b21e98b388d88663abc",
+      "src/world/calmWater.ts": "1f693efefde7860e5f4c33ede5bfc5b53401c7d2865fb3e0254a47dc7e4ebeaf",
+      "src/world/ecologyGeometry.ts": "1debc38f709a0bc960f82d16b3554ea24624f04229c097eefc548878f61c8864",
+      "src/world/riverEcology.ts": "9fa551ecdce21d97c217db05c6706a450d73e646120c3290a048d60290cd67d6",
+      "src/world/riverLighting.ts": "3d4cfede03e2e09b9747ca3c705cdac1a43ac8356ba28604c25adc40889191ab",
+      "src/world/bankRoots.ts": "db8a1ca5fbaba19fdb6894d604dee9247fc3ee6393a8161f7a84978bf3b07c35"
+    }
+  },
+  "status": {
+    "build": "pass",
+    "kayakPhysics": "pass",
+    "waterNumerics": "pass",
+    "waterIntegrationWebGL": "pass",
+    "waterIntegrationWebGPU": "aborted during prolonged software rendering; not a pass",
+    "legacyLightingWater": "not completed"
+  }
+}

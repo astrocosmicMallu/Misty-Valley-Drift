@@ -1,0 +1,31 @@
+{
+  "modifiedFiles": [
+    "src/main.ts",
+    "src/engine/journeyLighting.ts",
+    "src/world/phenomenaShader.ts",
+    "src/world/skyPhenomena.ts",
+    "src/ui/hud.ts",
+    "src/ui/style.css"
+  ],
+  "addedModules": [
+    "src/ui/expedition.ts"
+  ],
+  "unchangedExistingRuntimeFiles": 120,
+  "runtimeAssetsByteIdentical": true,
+  "forestMountainGeometryWaterAndPhysicsSourcesUnchanged": true,
+  "defaultOptionalEffects": {
+    "ice": false,
+    "corona": false,
+    "zodiacal": false
+  },
+  "automaticExternalRequests": 0,
+  "build": "PASS",
+  "optionalWebGL": "PASS",
+  "optionalNativeWebGPU": "PASS",
+  "desktopMouseMobileTouchKeyboardTabs": "PASS",
+  "localNormalAndHDRImportRestoreWebGL": "PASS",
+  "localNormalAndHDRImportRestoreNativeWebGPUWithRendering": "PASS",
+  "daynightControlsRegression": "PASS",
+  "kayakPhysicsRegression": "PASS",
+  "hardwareFPSBenchmark": "Not claimed"
+}

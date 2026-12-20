@@ -1,0 +1,12 @@
+import {chromium} from '@playwright/test';import assert from 'node:assert/strict';import fs from 'node:fs';
+const browser=await chromium.launch({headless:true,args:['--no-sandbox','--disable-webgpu','--use-angle=swiftshader']});const p=await browser.newPage({viewport:{width:800,height:550}});const errors=[];p.on('pageerror',e=>errors.push(String(e)));p.on('console',m=>{if(m.type()==='error')errors.push(m.text())});await p.goto('http://localhost:5173/?test=1');await p.waitForFunction(()=>document.body.classList.contains('loaded'),null,{timeout:180000});
+const results=await p.evaluate(()=>{const {fish,boat,renderer,land}=window.valley;const init=fish.diagnostics;const before={g:renderer.info.memory.geometries,t:renderer.info.memory.textures};
+ const a=fish.animals[0][0];const original=a.p.clone();fish.update(.016,1,boat.x,boat.s,0,land.obstacles);const hold=a.mode==='hold';
+ const bx=a.p.x+.15,s=-a.p.z;for(let i=0;i<90;i++)fish.update(1/60,2+i/60,bx,s,1,land.obstacles);const escape=a.p.distanceTo(original)>.25&&['escape','seek-cover','hide'].includes(a.mode);
+ for(let i=0;i<400;i++)fish.update(1/60,4+i/60,100,0,0,land.obstacles);const safe=fish.diagnostics.positions.every(p=>p.y<-.2&&p.y>p.bed+.1&&Number.isFinite(p.x));
+ fish.disturb(fish.animals[1][0].p.x,-fish.animals[1][0].p.z);const splash=fish.animals[1][0].fear===1;
+ const frozen=fish.freeze();const frozenCount=frozen.children.length;const hasRealTriangles=frozen.children.every(o=>o.geometry.attributes.position.count>1000);frozen.traverse(o=>{if(o.geometry)o.geometry.dispose();if(o.material)o.material.dispose()});
+ for(let i=0;i<60;i++)fish.update(.016,12+i,0,i*170,0,[]);const allocations={g:renderer.info.memory.geometries,t:renderer.info.memory.textures};return {counts:[init.arcticGrayling,init.lakeChub],hold,escape,safe,splash,frozenCount,hasRealTriangles,stableAllocations:before.g===allocations.g&&before.t===allocations.t,recycles:fish.recycles};});
+assert.deepEqual(results.counts,[8,28]);for(const key of ['hold','escape','safe','splash','hasRealTriangles','stableAllocations'])assert.ok(results[key],key);assert.equal(results.frozenCount,36);assert.ok(results.recycles>0);
+// Visual coverage is now in river-ecosystem.mjs; avoid a redundant full-resolution reload.
+assert.equal(errors.length,0,errors.join('\n'));fs.writeFileSync('tests/fish-report.json',JSON.stringify({...results,errors,notes:'Behaviour and GPU-allocation checks, not a biological population survey or real-hardware performance benchmark.'},null,2));console.log(results);await browser.close();

@@ -1,0 +1,53 @@
+{
+  "url": "http://localhost:5173/?test=1",
+  "viewport": {
+    "width": 900,
+    "height": 650,
+    "pixelRatio": 1
+  },
+  "quality": "High",
+  "backend": "WEBGL2 FALLBACK",
+  "distance": 0,
+  "camera": {
+    "position": [
+      0,
+      1.2900167619207823,
+      0.3
+    ],
+    "quaternion": [
+      -0.02266770907484328,
+      0.000007238705312467076,
+      0.000001267653824991984,
+      0.9997430544451371
+    ],
+    "fov": 62,
+    "aspect": 1.3846153846153846,
+    "near": 0.12,
+    "far": 650
+  },
+  "windClock": 0.023299999997019767,
+  "treeCounts": {
+    "conifers": 620,
+    "birches": 420
+  },
+  "material": {
+    "normalScale": [
+      0.04,
+      0.04
+    ],
+    "roughness": 1,
+    "alphaTest": 0.45,
+    "normalMap": "http://localhost:5173/assets/ground-normal.webp",
+    "roughnessMap": "http://localhost:5173/assets/ground-rough.webp"
+  },
+  "treeModel": 66,
+  "birchCrownVertices": 96,
+  "overlayCSS": ".hud,.intro,.touch-controls,.toast,.vertical-note,.engine-tag{visibility:hidden!important}",
+  "errors": [],
+  "sourceHashes": {
+    "src/world/landscape.ts": "615ad5746ce9f350de2211dbbeb914cc52e0e01fd352d372ee8751a424686c97",
+    "src/world/birch.ts": "0f8a7e88165fa5e289d25d9035dbf14a57e08758d742268bc21cce387fc769d9",
+    "src/engine/setup.ts": "d118b1fc57279c43eb267d343518a780f4e66f490b20940db21a0c4cd28ea87f",
+    "src/main.ts": "3f211990c1adbae8b5e0ab6cdaffb8b490f77f095d1df30d1a3a426861b7d17d"
+  }
+}

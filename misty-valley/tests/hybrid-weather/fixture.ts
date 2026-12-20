@@ -1,0 +1,8 @@
+import * as T from 'three/webgpu';
+import {HybridWeather} from '../../src/world/hybridWeather';
+import {skyWeather} from '../../src/world/skyWeather';
+import {updateForestWind,forestWind} from '../../src/world/forestWind';
+const scene=new T.Scene();scene.background=new T.Color('#14202e');const ambient=new T.HemisphereLight('white','black',1);scene.add(ambient);scene.userData.journeyFog={fogDensity:{value:.004},heightDensity:{value:.0014}};const audio={ctx:null,master:null};const w=new HybridWeather(scene,audio as any,false);w.attach();let impulses=0;const water={rainImpact(){impulses++},local:{impulse(){impulses++}}};const boat={x:0,s:0};let t=0;const camera=new T.PerspectiveCamera(65,1,.1,100);camera.position.set(0,2,0);const r=new T.WebGPURenderer({forceWebGL:!location.search.includes('gpu'),antialias:false});r.setSize(256,256);await r.init();document.body.append(r.domElement);
+function step(seconds:number,playing=true){for(let j=0;j<seconds*10;j++){t+=.1;w.update(.1,playing,boat as any,water as any);skyWeather.update(t);updateForestWind(t,0,0);scene.userData.journeyFog.fogDensity.value=.004;scene.userData.journeyFog.heightDensity.value=.0014;ambient.intensity=1;scene.environmentIntensity=1;w.applyAtmosphere();w.render(.1,camera)}}
+async function image(){const out=new T.RenderTarget(256,256);r.setRenderTarget(out);r.render(scene,camera);r.setRenderTarget(null);const data=await r.readRenderTargetPixelsAsync(out,0,0,256,256);out.dispose();return Array.from(new Uint8Array(data.buffer))}
+(window as any).weatherTest={w,scene,audio,skyWeather,forestWind,step,image,backend:r.backend.constructor.name,get impulses(){return impulses}};

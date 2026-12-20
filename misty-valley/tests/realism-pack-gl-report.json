@@ -1,0 +1,38 @@
+{
+  "result": {
+    "initial": true,
+    "tiers": [
+      {
+        "id": "25mb",
+        "active": "25mb",
+        "w": 1024,
+        "models": 54,
+        "status": "25 MB limit · 1024px pack active · 4.52 MB pack. Bundled water, sky and trees retained."
+      },
+      {
+        "id": "100mb",
+        "active": "100mb",
+        "w": 1536,
+        "models": 54,
+        "status": "100 MB limit · 1536px pack active · 9.29 MB pack. Bundled water, sky and trees retained."
+      },
+      {
+        "id": "300mb",
+        "active": "300mb",
+        "w": 2048,
+        "models": 54,
+        "status": "300 MB limit · 2048px pack active · 15.95 MB pack. Bundled water, sky and trees retained."
+      }
+    ],
+    "restored": true,
+    "guard": true,
+    "backend": "WebGLBackend"
+  },
+  "fallback": {
+    "active": null,
+    "restored": true,
+    "status": "Pack not applied: Could not download riverbed-normal.webp; check your connection and retry. Bundled scene retained."
+  },
+  "requests": 42,
+  "errors": []
+}

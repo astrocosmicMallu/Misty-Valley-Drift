@@ -1,0 +1,66 @@
+{
+  "modifiedIntegrationFiles": [
+    "src/world/skyWeather.ts",
+    "src/world/atmosphere.ts",
+    "src/engine/journeyLighting.ts",
+    "src/main.ts",
+    "src/ui/style.css"
+  ],
+  "addedRuntimeModules": [
+    "src/world/cloudProfiles.ts",
+    "src/ui/skyObservatory.ts"
+  ],
+  "build": "PASS",
+  "kayakPhysics": "PASS",
+  "webgl": [],
+  "webgpu": [],
+  "imageChecks": {
+    "gl": {
+      "frames": 18,
+      "errors": [],
+      "minimumPairwiseGenusPixelDifference": 3.0853598484848486,
+      "driftPixelDifference": 11.214772727272726,
+      "windFrozenEvolutionPixelDifference": 0.6012594696969698,
+      "dayNightPixelDifference": 95.79959280303031,
+      "windFrozenOffsetsEqual": true
+    },
+    "gpu": {
+      "frames": 18,
+      "errors": [],
+      "minimumPairwiseGenusPixelDifference": 1.9484375,
+      "driftPixelDifference": 10.973044507575757,
+      "windFrozenEvolutionPixelDifference": 0.920189393939394,
+      "dayNightPixelDifference": 96.55784564393939,
+      "windFrozenOffsetsEqual": true
+    }
+  },
+  "skyControls": {
+    "errors": [],
+    "checks": [
+      "All eight cloud selections apply from the Sky drawer",
+      "New random sky returns to evolving mode",
+      "Noon and Find Sun aim the camera; River view restores it",
+      "Below-horizon sun is reported, not moved into the sky",
+      "Find Moon works with the actual lunar position",
+      "Cloud atlas drawer stays inside mobile and desktop widths"
+    ]
+  },
+  "compactControls": {
+    "errors": [],
+    "checks": [
+      "Existing actions preserved once; drawer and Escape work",
+      "Ten explicit previews persist across sky updates",
+      "Return restores date/hour/pause/weather",
+      "Hints fade after five seconds; cloud motion advances and is adjustable",
+      "Top controls fit 320px",
+      "Top controls fit 390px",
+      "Top controls fit 800px",
+      "Top controls fit 1280px"
+    ],
+    "clouds": {
+      "distance": 530.9413856997096,
+      "clockDelta": 60,
+      "rate": 6
+    }
+  }
+}

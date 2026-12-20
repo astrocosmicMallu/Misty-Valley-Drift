@@ -1,0 +1,104 @@
+{
+  "version": 2,
+  "id": "200mb",
+  "totalBytes": 7162514,
+  "textureGpuEstimate": 44739240,
+  "files": [
+    {
+      "name": "ground-color.webp",
+      "path": "/optional/nature-common/floor-color.webp",
+      "bytes": 553850,
+      "sha256": "e0e6f7bb5447b3397d2af50bc4f8b534b9559a8d744f0d529e1f494c4bde83dd",
+      "key": "ground-color",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "riverbed-color.webp",
+      "path": "/optional/nature-common/river-color.webp",
+      "bytes": 304710,
+      "sha256": "6f79121e5369ae69a84c7ba61bcc716e1d7ae81f5a9c5b20432ad626fd51f5f6",
+      "key": "riverbed-color",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "rock-color.webp",
+      "path": "/optional/realism-25mb-v1/rock-color.webp",
+      "bytes": 529918,
+      "sha256": "53207294e3769a70d02f1f45bb341ee672e889c584eedfa96adbdf70e821559b",
+      "key": "rock-color",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "bark-color.webp",
+      "path": "/optional/realism-25mb-v1/bark-color.webp",
+      "bytes": 291964,
+      "sha256": "1a504085fa7938f7cb99b600840ee14315532ea9249e695b86da7f0f01c0653e",
+      "key": "bark-color",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "ground-normal.webp",
+      "path": "/optional/nature-common/floor-normal.webp",
+      "bytes": 667502,
+      "sha256": "1818b0c903342a1d760a7b7cc3a57793adeeaad6e40299ad30a99c29ec2ab4e8",
+      "key": "ground-normal",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "riverbed-normal.webp",
+      "path": "/optional/nature-common/river-normal.webp",
+      "bytes": 486296,
+      "sha256": "7ae8d3311456b29c69e057d37fcfdd451eb2f3851d21fd6057bf5a39bf46e25b",
+      "key": "riverbed-normal",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "rock-normal.webp",
+      "path": "/optional/realism-25mb-v1/rock-normal.webp",
+      "bytes": 571984,
+      "sha256": "e0be248676e93358dfe48dc16be34f4238a6312abfda78bccf35f292c396e931",
+      "key": "rock-normal",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "bark-normal.webp",
+      "path": "/optional/realism-25mb-v1/bark-normal.webp",
+      "bytes": 578546,
+      "sha256": "db1c8032512e4e42a9e21d7576f2e5a176f0ca933046c140bf2602d678a65761",
+      "key": "bark-normal",
+      "width": 1024,
+      "height": 1024
+    },
+    {
+      "name": "moss.glb",
+      "path": "/optional/realism-25mb-v1/moss.glb",
+      "bytes": 104476,
+      "sha256": "89cf65bc60f6b0bdfee759341cf30e9a923bc13a1e05a1ade1f8424d5aaf5caf"
+    },
+    {
+      "name": "fern.glb",
+      "path": "/optional/realism-25mb-v1/fern.glb",
+      "bytes": 110148,
+      "sha256": "9c1611bbbee1590188d06dfa6e62f9f409a8ea3f3857df91731a88a80d46b6a6"
+    },
+    {
+      "name": "boulder.glb",
+      "path": "/optional/nature-common/boulder.glb",
+      "bytes": 1164992,
+      "sha256": "b8e85f3e4d3cb3bfbb3247f2a850917d13ea4f64b6eeb55fdba20f17412a848e"
+    },
+    {
+      "name": "lighting.hdr",
+      "path": "/optional/nature-common/misty-pines.hdr",
+      "bytes": 1798128,
+      "sha256": "08498ace1298518032d26899d42b1fb405ffebb9ee8c447642922001de5a1808"
+    }
+  ]
+}
